@@ -960,7 +960,7 @@ SPEED_CATS = ("iPhone", "Samsung", "Konzoly", "MacBook", "Apple Watch")
 SPEED_WINDOW = 4          # koľko dní má inzerát na predaj, aby sa rátal ako "rýchlo predaný"
 
 
-def speed_data(db, now, start, keep_days=56):
+def speed_data(db, now, start, keep_days=400):
     """Rýchlosť predaja po dňoch: pre inzeráty pridané v daný deň [počet, koľko z nich sa predalo do 4 dní].
     Vynechá prvé 2 dni po spustení (bot dobiehal staré inzeráty) a dni, ktoré ešte nemajú celé 4 dni."""
     day = lambda t: time.strftime("%Y-%m-%d", time.gmtime(t + 3600))      # slovenský čas (CET)
