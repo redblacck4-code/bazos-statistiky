@@ -952,7 +952,33 @@ def web_data(db, now):
               for m, x in per.items() if x["act"] + x["sold"] >= 5]
     hist = load(HISTORY, {})
     return {"updated": now, "od": start, "predaje_od": sold_from, "modely": models,
-            "historia": {d: h for d, h in sorted(hist.items())[-12:]}}
+            "historia": {d: h for d, h in sorted(hist.items())[-12:]},
+            "rychlost": speed_data(db, now, start)}
+
+
+SPEED_CATS = ("iPhone", "Samsung", "Konzoly", "MacBook", "Apple Watch")
+SPEED_WINDOW = 4          # koľko dní má inzerát na predaj, aby sa rátal ako "rýchlo predaný"
+
+
+def speed_data(db, now, start, keep_days=56):
+    """Rýchlosť predaja po dňoch: pre inzeráty pridané v daný deň [počet, koľko z nich sa predalo do 4 dní].
+    Vynechá prvé 2 dni po spustení (bot dobiehal staré inzeráty) a dni, ktoré ešte nemajú celé 4 dni."""
+    day = lambda t: time.strftime("%Y-%m-%d", time.gmtime(t + 3600))      # slovenský čas (CET)
+    first_ok = day(start + 2 * 86400)
+    last_ok = day(now - (SPEED_WINDOW + 1) * 86400)
+    out = {}
+    for r in db.values():
+        c = category(r["m"])
+        if c not in SPEED_CATS or r.get("x") or r.get("re"):
+            continue
+        d = day(r["f"])
+        if not (first_ok <= d <= last_ok):
+            continue
+        x = out.setdefault(c, {}).setdefault(d, [0, 0])
+        x[0] += 1
+        if sold(r) and r["g"] - r["f"] <= SPEED_WINDOW * 86400:
+            x[1] += 1
+    return {c: [[d, *v] for d, v in sorted(days.items())][-keep_days:] for c, days in out.items()}
 
 
 def export():
