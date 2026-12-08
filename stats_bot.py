@@ -356,9 +356,21 @@ def link_relists(db, now):
 # ---------------------------------------------------------------- dáta
 def load(path, default):
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        obj = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return default
+    if path == LISTINGS:
+        migrate(obj)
+    return obj
+
+
+def migrate(db):
+    """MacBook Pro M2–M4 Pro/Max bol jeden model – rozdelí staré záznamy na M2 / M3 / M4 podľa nadpisu."""
+    for r in db.values():
+        if r.get("m") == "MacBook Pro M2–M4 Pro/Max":
+            g = re.search(r"\bm([234])\s*-?\s*(pro|max)\b", r.get("t", ""), re.I)
+            if g:
+                r["m"] = f"MacBook Pro M{g.group(1)} Pro/Max"
 
 
 def save(path, obj):
