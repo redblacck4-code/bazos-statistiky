@@ -703,18 +703,18 @@ def build_report(send):
     if days_running < 10:
         lines.append("<i>Dát je zatiaľ málo – čísla budú presnejšie po 2–3 týždňoch.</i>")
 
-    ranked = [(m, s) for m, s in st.items() if s["cohort"] >= 4 and s["fast_pct"] is not None]
+    ranked = [(m, s) for m, s in st.items() if s["cohort"] >= 15 and s["fast_pct"] is not None]   # menej kusov = náhoda
     ranked.sort(key=lambda x: (-x[1]["fast_pct"], x[1]["med_days"] if x[1]["med_days"] is not None else 99))
     if ranked:
         lines += ["", "🔥 <b>Najväčší záujem</b> (najviac zmizne do 3 dní)"]
         for m, s in ranked[:10]:
-            pr = f" · {s['price']} €" if s["price"] else ""
-            lines.append(f"• {esc(m)}: <b>{s['fast_pct']} %</b> do 3 dní · medián {fmt_days(s['med_days'])}{pr}")
+            pr = f" · inzeráty ~{s['price']} €" if s["price"] else ""
+            lines.append(f"• {esc(m)}: <b>{s['fast_pct']} %</b> do 3 dní ({s['cohort']} ks) · medián {fmt_days(s['med_days'])}{pr}")
         slow = ranked[max(10, len(ranked) - 5):][::-1]
         if slow:
             lines += ["", "🐢 <b>Najpomalšie</b>"]
             for m, s in slow:
-                lines.append(f"• {esc(m)}: {s['fast_pct']} % do 3 dní · medián {fmt_days(s['med_days'])}")
+                lines.append(f"• {esc(m)}: {s['fast_pct']} % do 3 dní ({s['cohort']} ks) · medián {fmt_days(s['med_days'])}")
 
     flips = best_flips(db, now)
     if flips:
