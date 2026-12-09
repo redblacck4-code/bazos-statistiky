@@ -1,19 +1,19 @@
 ﻿Kategória;Model;Medián ceny €;Variant (najčastejší);Aktívnych inzerátov;Nových za 30 dní;Nových za 7 dní;Zmizlo za 7 dní;Zmizlo za 30 dní;Medián dní do predaja;% zmizne do 3 dní;% zlacnených
-Apple Watch;Apple Watch Ultra 2;360;;73;104;42;7;7;10,1;0;13
+Apple Watch;Apple Watch Ultra 2;360;;72;103;41;7;7;10,1;0;14
 Apple Watch;Apple Watch SE;120;;48;64;24;13;15;5,2;4;14
-Apple Watch;Apple Watch Ultra;255;;46;54;29;1;1;5,7;0;2
+Apple Watch;Apple Watch Ultra;255;;46;53;28;2;1;5,7;0;2
 Apple Watch;Apple Watch Series 9;190;;34;31;16;2;1;8,7;0;13
-Apple Watch;Apple Watch Series 10;230;;32;44;15;3;4;9,1;0;18
 Apple Watch;Apple Watch Ultra 3;520;;32;38;22;2;3;3,3;4;18
-Apple Watch;Apple Watch Series 8;130;;29;34;13;2;2;7,7;0;6
-Apple Watch;Apple Watch Series 11;290;;26;32;10;4;5;6,2;0;9
-Apple Watch;Apple Watch Series 12;360;;25;39;17;6;9;3,7;6;21
+Apple Watch;Apple Watch Series 10;230;;30;44;15;3;4;9,1;0;18
+Apple Watch;Apple Watch Series 8;130;;29;33;12;2;2;7,7;0;6
+Apple Watch;Apple Watch Series 12;360;;24;39;17;6;9;3,7;6;21
+Apple Watch;Apple Watch Series 11;290;;24;32;10;4;5;6,2;0;9
 Apple Watch;Apple Watch Ultra 4;750;;19;29;12;4;4;7,6;4;24
 Garmin;Garmin Fenix 8;575;;33;45;18;10;8;4,1;8;29
 Garmin;Garmin Fenix 7 Pro;370;;17;11;9;2;1;5,7;0;0
 Garmin;Garmin Epix Pro;370;;15;12;8;0;0;;0;8
-Garmin;Garmin Fenix 7X;300;;15;11;5;2;1;11,9;0;27
-Garmin;Garmin Instinct 2X/3;230;;13;9;1;1;1;9,2;0;33
+Garmin;Garmin Fenix 7X;300;;14;11;5;2;1;11,9;0;27
+Garmin;Garmin Instinct 2X/3;230;;12;9;1;1;1;9,2;0;33
 Garmin;Garmin Venu 3/X1;195;;11;13;6;2;0;;0;8
 Garmin;Garmin Epix 2;290;;10;5;3;1;1;2,9;50;20
 Garmin;Garmin Fenix 7;250;;8;3;2;0;0;;0;0
@@ -24,8 +24,8 @@ Garmin;Garmin Fenix 9 Pro;1100;;4;5;1;1;0;;0;40
 Garmin;Garmin Forerunner 265/570;330;;4;2;2;0;0;;0;0
 Garmin;Garmin Forerunner 970;550;;3;3;1;0;0;;0;0
 Garmin;Garmin Fenix 9;320;;3;2;2;0;0;;0;0
-Konzoly;PS5 Slim s mechanikou;700;;118;214;115;41;53;4,0;7;21
-Konzoly;PS5 s mechanikou;620;;108;238;115;60;76;3,8;11;13
+Konzoly;PS5 Slim s mechanikou;700;;118;214;115;42;54;4,0;7;21
+Konzoly;PS5 s mechanikou;620;;108;238;115;62;78;3,9;11;13
 Konzoly;PS5 Pro;1250;;40;72;41;15;21;4,2;10;18
 Konzoly;PS5 Slim Digital;700;;22;45;19;4;6;5,7;3;22
 Konzoly;PS5 Digital;600;;11;17;11;4;4;5,8;0;18
@@ -41,7 +41,7 @@ Mac;Mac mini M2 Pro;670;16/512;2;0;0;0;0;;;
 MacBook;MacBook Air M1;465;8/256;46;47;18;13;15;4,8;0;23
 MacBook;MacBook Air M2;700;8/256;37;30;7;10;7;4,4;0;23
 MacBook;MacBook Air M4;900;16/256;34;34;18;11;9;3,2;7;12
-MacBook;MacBook Pro 13 M1;540;8/256;22;14;11;2;1;4,4;0;21
+MacBook;MacBook Pro 13 M1;540;8/256;22;14;11;1;1;4,4;0;21
 MacBook;MacBook Pro M1 Pro/Max;835;16/512;22;13;4;3;3;4,6;0;31
 MacBook;MacBook Pro M2 Pro/Max;1100;16/512;15;9;5;2;1;9,3;0;11
 MacBook;MacBook Neo;650;8/512;12;5;3;0;0;;0;20
@@ -58,54 +58,54 @@ MacBook;MacBook Pro M2–M4 Pro/Max;1450;18/1TB;1;1;1;0;0;;;0
 Ostatné;iPad Pro (M);595;;0;1;1;1;1;5,1;0;0
 Ostatné;iPad Air (M);570;;0;0;0;1;0;;;
 Samsung;Galaxy S26 Ultra;950;512 GB;84;96;47;9;11;4,7;4;16
-Samsung;Galaxy S25 Ultra;655;256 GB;78;65;40;13;12;4,9;8;12
+Samsung;Galaxy S25 Ultra;655;256 GB;78;65;40;12;12;4,9;8;12
 Samsung;Galaxy S26;650;256 GB;76;66;30;12;10;4,4;8;23
 Samsung;Galaxy S25;500;256 GB;70;71;39;10;6;4,8;2;23
 Samsung;Galaxy S24 Ultra;600;512 GB;64;57;29;9;7;6,2;2;14
 Samsung;Galaxy S23;250;256 GB;56;46;24;10;7;4,6;6;13
 Samsung;Galaxy S24;300;128 GB;44;45;20;14;12;4,8;5;16
 Samsung;Galaxy S23 Ultra;350;256 GB;41;60;18;8;9;4,6;0;10
-Samsung;Galaxy Z Flip 7;545;512 GB;37;35;18;3;2;3,3;0;17
-Samsung;Galaxy Z Flip 6;350;256 GB;34;21;13;0;1;3,0;0;10
-Samsung;Galaxy Z Fold 7;820;512 GB;30;25;13;3;4;4,1;0;12
-Samsung;Galaxy Z Fold 8;1200;256 GB;25;31;10;2;2;1,8;8;19
+Samsung;Galaxy Z Flip 7;545;512 GB;37;33;14;3;2;3,3;0;18
+Samsung;Galaxy Z Flip 6;350;256 GB;34;19;10;0;1;3,0;0;11
+Samsung;Galaxy Z Fold 7;820;512 GB;30;24;11;3;4;4,1;0;12
+Samsung;Galaxy Z Fold 8;1200;256 GB;25;30;9;2;2;1,8;8;20
 Samsung;Galaxy S25 FE;435;128 GB;22;17;12;2;4;3,0;22;24
-Samsung;Galaxy Z Flip 5;290;512 GB;18;17;4;5;3;5,9;7;18
+Samsung;Galaxy Z Flip 5;290;512 GB;18;17;3;5;3;5,9;7;18
 Samsung;Galaxy Z Fold 5;460;512 GB;17;9;4;3;1;7,2;0;0
 Samsung;Galaxy S23+;330;256 GB;14;12;3;4;1;8,2;0;8
 Samsung;Galaxy Z Flip 8;725;256 GB;12;11;4;2;0;;0;0
 Samsung;Galaxy S23 FE;250;128 GB;11;23;8;5;2;3,8;0;4
-Samsung;Galaxy Z Fold 6;400;256 GB;11;9;4;1;1;9,2;0;33
-Samsung;Galaxy S24+;450;512 GB;11;6;4;0;0;;0;33
+Samsung;Galaxy Z Fold 6;400;256 GB;11;8;3;1;1;9,2;0;38
+Samsung;Galaxy S24+;450;512 GB;11;5;3;0;0;;0;40
 Samsung;Galaxy S26 FE;600;256 GB;9;24;10;3;3;3,5;5;17
-Samsung;Galaxy Z Fold 8 Ultra;1280;256 GB;9;13;3;4;1;14,3;0;8
+Samsung;Galaxy Z Fold 8 Ultra;1280;256 GB;9;13;3;3;1;14,3;0;8
 Samsung;Galaxy S24 FE;270;128 GB;9;10;4;2;3;2,8;25;10
 Samsung;Galaxy S25+;650;256 GB;5;4;1;4;3;4,8;0;0
-iPhone;iPhone 13;235;128 GB;272;374;171;44;53;4,8;3;13
-iPhone;iPhone 15 Pro;510;128 GB;240;397;169;47;55;4,8;4;16
-iPhone;iPhone 16 Pro;645;128 GB;239;439;174;56;62;5,5;4;17
-iPhone;iPhone 14;270;128 GB;196;302;137;33;37;4,8;3;14
+iPhone;iPhone 13;235;128 GB;280;374;171;44;53;4,8;3;13
+iPhone;iPhone 15 Pro;510;128 GB;240;397;169;48;56;4,9;4;16
+iPhone;iPhone 16 Pro;645;128 GB;232;439;174;56;62;5,5;4;17
+iPhone;iPhone 14;270;128 GB;195;303;138;33;37;4,8;3;14
+iPhone;iPhone 15 Pro Max;580;256 GB;173;277;110;24;26;5,0;1;15
 iPhone;iPhone 13 Pro;300;128 GB;173;246;123;31;36;4,9;1;13
-iPhone;iPhone 15 Pro Max;580;256 GB;171;277;110;24;26;5,0;1;15
-iPhone;iPhone 16 Pro Max;730;256 GB;167;240;111;36;30;5,6;1;15
-iPhone;iPhone 14 Pro;390;128 GB;163;245;116;46;49;5,7;4;10
 iPhone;iPhone 15;380;128 GB;163;244;99;34;41;4,2;5;14
-iPhone;iPhone 17 Pro;940;256 GB;145;262;113;45;40;5,4;3;15
-iPhone;iPhone 14 Pro Max;410;256 GB;142;216;94;19;27;4,6;4;15
-iPhone;iPhone 18 Pro;1300;256 GB;130;169;93;18;21;4,9;4;14
-iPhone;iPhone 13 mini;230;128 GB;119;179;76;20;26;5,3;1;11
-iPhone;iPhone 16;520;128 GB;106;172;65;29;32;5,3;4;22
-iPhone;iPhone 17 Pro Max;1000;256 GB;99;174;67;30;42;4,4;6;16
-iPhone;iPhone 17;770;256 GB;94;131;62;12;17;4,2;3;15
-iPhone;iPhone 18 Pro Max;1450;256 GB;91;132;60;26;22;4,7;2;23
+iPhone;iPhone 16 Pro Max;730;256 GB;163;240;111;35;30;5,6;1;15
+iPhone;iPhone 14 Pro;390;128 GB;162;242;113;46;50;5,6;4;10
+iPhone;iPhone 17 Pro;940;256 GB;144;262;113;45;40;5,4;3;15
+iPhone;iPhone 14 Pro Max;410;256 GB;140;216;94;19;27;4,6;4;15
+iPhone;iPhone 18 Pro;1300;256 GB;130;167;90;19;22;5,1;4;14
+iPhone;iPhone 13 mini;230;128 GB;120;179;76;19;26;5,3;1;11
+iPhone;iPhone 16;520;128 GB;105;172;65;29;32;5,3;4;22
+iPhone;iPhone 17 Pro Max;1000;256 GB;97;173;66;32;44;4,6;6;16
+iPhone;iPhone 17;770;256 GB;92;131;62;12;17;4,2;3;15
+iPhone;iPhone 18 Pro Max;1450;256 GB;91;125;53;23;21;4,7;2;25
 iPhone;iPhone 13 Pro Max;330;128 GB;68;92;38;8;13;3,8;5;9
-iPhone;iPhone 12 Pro;190;128 GB;65;151;44;10;15;3,7;3;17
-iPhone;iPhone Air;690;256 GB;62;76;25;11;15;5,2;5;26
-iPhone;iPhone 12;165;128 GB;55;89;36;15;20;5,0;3;6
+iPhone;iPhone 12 Pro;190;128 GB;64;151;44;10;15;3,7;3;17
+iPhone;iPhone Air;690;256 GB;62;76;25;12;16;5,2;5;26
+iPhone;iPhone 12;165;128 GB;54;89;36;15;20;5,0;3;6
 iPhone;iPhone 12 Pro Max;260;128 GB;38;78;31;8;9;4,6;5;3
 iPhone;iPhone 12 mini;175;128 GB;35;51;25;5;9;2,8;13;4
-iPhone;iPhone 14 Plus;330;128 GB;26;46;16;8;6;9,7;0;13
+iPhone;iPhone 14 Plus;330;128 GB;27;46;16;8;6;9,7;0;13
 iPhone;iPhone 16e;390;128 GB;23;39;17;6;14;3,7;13;13
-iPhone;iPhone 16 Plus;600;128 GB;21;35;16;5;5;4,9;0;6
-iPhone;iPhone 15 Plus;380;128 GB;14;31;7;3;4;4,2;0;26
+iPhone;iPhone 16 Plus;600;128 GB;20;35;16;5;5;4,9;0;6
+iPhone;iPhone 15 Plus;380;128 GB;13;31;7;3;4;4,2;0;26
 iPhone;iPhone 17e;525;256 GB;12;19;12;3;3;8,2;0;5
