@@ -5,8 +5,7 @@ Apple Watch;Apple Watch Ultra;260;;54;55;25;1;1;5,7;0;4
 Apple Watch;Apple Watch Series 10;230;;45;52;22;3;3;9,3;0;15
 Apple Watch;Apple Watch Series 8;130;;37;33;13;3;3;8,8;0;6
 Apple Watch;Apple Watch Ultra 3;500;;36;39;22;2;3;3,3;4;18
-Apple Watch;Apple Watch Series 8;130;;36;33;13;3;3;8,8;0;6
-Apple Watch;Apple Watch Series 9;180;;33;33;16;3;2;11,1;0;12
+Apple Watch;Apple Watch Series 9;180;;34;33;16;3;2;11,1;0;12
 Apple Watch;Apple Watch Series 12;360;;28;41;18;7;11;4,4;6;20
 Apple Watch;Apple Watch Series 11;290;;28;34;11;6;7;8,5;0;15
 Apple Watch;Apple Watch Ultra 4;760;;19;31;11;4;4;7,6;4;26
@@ -41,7 +40,7 @@ Mac;Mac mini M4 Pro;1350;24/512;4;2;0;0;0;;0;0
 Mac;Mac mini M2 Pro;670;16/512;2;0;0;0;0;;;
 MacBook;MacBook Air M1;465;8/256;46;50;19;14;17;5,9;0;26
 MacBook;MacBook Air M2;700;8/256;40;33;6;10;7;4,4;0;21
-MacBook;MacBook Air M4;900;16/256;33;35;15;9;10;3,2;7;11
+MacBook;MacBook Air M4;900;16/256;33;35;15;8;10;3,2;7;11
 MacBook;MacBook Pro 13 M1;540;8/256;20;16;13;1;1;4,4;0;19
 MacBook;MacBook Pro M1 Pro/Max;835;16/512;20;14;3;4;4;5,4;0;29
 MacBook;MacBook Air M3;825;8/512;13;11;5;1;1;5,9;0;27
@@ -82,26 +81,26 @@ Samsung;Galaxy Z Fold 6;400;256 GB;10;9;4;1;1;9,2;0;33
 Samsung;Galaxy S26 FE;600;256 GB;8;26;10;3;3;3,5;5;27
 Samsung;Galaxy Z Fold 8 Ultra;1280;256 GB;8;13;2;3;1;14,3;0;8
 Samsung;Galaxy S25+;650;256 GB;5;4;0;4;3;4,8;0;0
-iPhone;iPhone 13;235;128 GB;248;408;175;44;57;4,8;3;12
-iPhone;iPhone 16 Pro;650;128 GB;243;481;191;57;68;5,6;3;17
-iPhone;iPhone 15 Pro;505;128 GB;233;426;164;49;61;5,1;4;17
-iPhone;iPhone 14;270;128 GB;193;330;145;36;41;4,4;2;14
+iPhone;iPhone 13;235;128 GB;251;408;175;44;57;4,8;3;12
+iPhone;iPhone 16 Pro;650;128 GB;243;480;189;57;69;5,7;3;17
+iPhone;iPhone 15 Pro;505;128 GB;238;426;163;50;62;5,2;4;17
+iPhone;iPhone 14;270;128 GB;195;330;145;35;42;4,4;2;14
 iPhone;iPhone 17 Pro;940;256 GB;177;297;131;52;49;5,8;3;16
-iPhone;iPhone 15 Pro Max;590;256 GB;173;301;124;26;31;5,3;1;15
-iPhone;iPhone 14 Pro;400;128 GB;166;263;120;47;53;5,6;4;10
-iPhone;iPhone 15;380;128 GB;164;261;100;31;41;4,2;4;15
-iPhone;iPhone 13 Pro;300;128 GB;163;260;123;33;41;5,0;1;12
+iPhone;iPhone 15 Pro Max;590;256 GB;176;303;126;27;32;5,3;1;15
+iPhone;iPhone 14 Pro;400;128 GB;166;263;120;46;53;5,6;4;10
+iPhone;iPhone 15;380;128 GB;166;261;100;31;42;4,2;4;15
+iPhone;iPhone 13 Pro;300;128 GB;165;260;123;33;41;5,0;1;12
 iPhone;iPhone 16 Pro Max;740;256 GB;162;262;122;33;32;5,6;1;15
-iPhone;iPhone 18 Pro;1300;256 GB;136;183;102;19;24;5,1;4;16
-iPhone;iPhone 14 Pro Max;405;256 GB;135;231;96;17;29;4,7;4;15
-iPhone;iPhone 13 mini;230;128 GB;122;192;79;19;28;5,5;1;11
-iPhone;iPhone 17 Pro Max;1030;256 GB;119;188;70;35;47;4,8;6;19
+iPhone;iPhone 14 Pro Max;405;256 GB;137;230;94;17;29;4,7;4;16
+iPhone;iPhone 18 Pro;1300;256 GB;137;183;102;19;24;5,1;4;16
+iPhone;iPhone 13 mini;230;128 GB;125;193;80;19;28;5,5;1;11
+iPhone;iPhone 17 Pro Max;1030;256 GB;119;188;70;36;48;4,8;6;19
 iPhone;iPhone 17;785;256 GB;107;144;70;15;20;5,3;3;13
-iPhone;iPhone 16;520;128 GB;105;188;73;34;38;5,3;4;21
-iPhone;iPhone 18 Pro Max;1450;256 GB;104;142;68;21;22;4,7;2;23
+iPhone;iPhone 16;520;128 GB;105;188;72;33;38;5,3;4;21
+iPhone;iPhone 18 Pro Max;1450;256 GB;104;142;67;22;23;4,7;2;23
 iPhone;iPhone 13 Pro Max;330;128 GB;71;101;45;8;15;6,6;4;11
 iPhone;iPhone Air;690;256 GB;69;83;29;13;18;5,4;5;28
-iPhone;iPhone 12 Pro;190;128 GB;66;162;40;11;15;3,7;3;17
+iPhone;iPhone 12 Pro;190;128 GB;68;164;42;11;15;3,7;3;16
 iPhone;iPhone 12;170;128 GB;55;98;42;16;22;5,0;3;5
 iPhone;iPhone 12 Pro Max;260;128 GB;39;86;33;9;10;5,7;5;2
 iPhone;iPhone 12 mini;175;128 GB;38;57;29;7;11;3,5;12;4
