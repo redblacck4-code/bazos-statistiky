@@ -957,6 +957,27 @@ def web_data(db, now):
                           "days": round(statistics.median(y["d"]), 1) if y["d"] else None}
                       for c, y in x["st"].items()}}
               for m, x in per.items() if x["act"] + x["sold"] >= 5]
+    # Denný trend: medián predajov (ok/top) za 30 dní teraz vs. k poslednej nedeli 23:00 (čas cenového prieskumu)
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    loc = datetime.fromtimestamp(now, ZoneInfo("Europe/Bratislava"))
+    sun = (loc - timedelta(days=(loc.weekday() + 1) % 7)).replace(hour=23, minute=0, second=0, microsecond=0)
+    if sun > loc:
+        sun -= timedelta(days=7)
+    sun = sun.timestamp()
+    win = {}
+    for r in db.values():
+        if sold(r) and cond(r) in ("ok", "top"):
+            w = win.setdefault(r["m"], ([], []))
+            if r["g"] >= now - 30 * 86400:
+                w[0].append(r["p"])
+            if sun - 30 * 86400 <= r["g"] <= sun:
+                w[1].append(r["p"])
+    for x in models:
+        a, b = win.get(x["m"], ([], []))
+        x["n30"] = len(a)
+        if len(a) >= 8 and len(b) >= 8:
+            x["tr"] = round(statistics.median(a) / statistics.median(b), 3)
     hist = load(HISTORY, {})
     return {"updated": now, "od": start, "predaje_od": sold_from, "modely": models,
             "historia": {d: h for d, h in sorted(hist.items())[-12:]},
