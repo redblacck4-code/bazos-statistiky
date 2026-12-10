@@ -12,6 +12,7 @@ Použitie:
   python stats_bot.py report    – pošle týždenný prehľad do Telegramu (nedeľa večer)
   python stats_bot.py flips     – spracuje správy o kúpe/predaji z Telegramu (každých 20 min)
   python stats_bot.py show      – vypíše prehľad len na obrazovku (nič neposiela)
+  python stats_bot.py heureka   – denný prieskum cien nových kusov na Heureke (o polnoci)
 Premenné prostredia: TELEGRAM_TOKEN, TELEGRAM_CHAT_ID
 """
 import csv, json, os, random, re, statistics, sys, time
@@ -21,6 +22,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import modely as M
+import heureka as H
 
 DATA = Path(__file__).with_name("data")
 LISTINGS = DATA / "listings.json"     # všetky sledované inzeráty
@@ -748,6 +750,11 @@ def build_report(send):
         if parts:
             lines.append("• čas: " + ", ".join(f"{p} {fmt_days(x)}" for p, x, _ in parts))
 
+    try:
+        lines += H.weekly_lines({k: x["cena"] for k, x in sp.items() if "cena" in x} if sp else {}, esc)
+    except Exception as e:
+        print(f"[!] heureka prehľad: {e}", file=sys.stderr)
+
     fl = flip_summary()
     if fl:
         lines += ["", fl]
@@ -953,7 +960,7 @@ def web_data(db, now):
     hist = load(HISTORY, {})
     return {"updated": now, "od": start, "predaje_od": sold_from, "modely": models,
             "historia": {d: h for d, h in sorted(hist.items())[-12:]},
-            "rychlost": speed_data(db, now, start)}
+            "rychlost": speed_data(db, now, start), "heureka": H.web()}
 
 
 SPEED_CATS = ("iPhone", "Samsung", "Konzoly", "MacBook", "Apple Watch")
@@ -1075,6 +1082,11 @@ if __name__ == "__main__":
         export()
     elif mode == "flips":
         process_flips()
+        export()
+    elif mode == "heureka":
+        _db = load(LISTINGS, {})
+        _sp = sold_prices(_db, time.time()) if _db else {}
+        H.survey({k: x["cena"] for k, x in _sp.items() if "cena" in x}, telegram, esc)
         export()
     elif mode == "show":
         print(re.sub(r"</?[bi]>", "", build_report(send=False)))
