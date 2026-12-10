@@ -3,8 +3,8 @@ Apple Watch SE;funkčný (bežný + top);130;19;5,3
 Apple Watch SE;✅ bežný;120;9;7,4
 Apple Watch SE;⭐ top / záruka;140;10;5,2
 Apple Watch Series 10;funkčný (bežný + top);150;5;9,3
-Apple Watch Series 11;funkčný (bežný + top);280;10;7,4
-Apple Watch Series 11;⭐ top / záruka;280;7;6,2
+Apple Watch Series 11;funkčný (bežný + top);280;11;8,5
+Apple Watch Series 11;⭐ top / záruka;280;8;7,3
 Apple Watch Series 12;funkčný (bežný + top);380;6;6,7
 Apple Watch Series 12;🆕 nový;390;5;3,7
 Apple Watch Ultra 2;funkčný (bežný + top);350;13;9,4
@@ -22,8 +22,8 @@ PS5 Pro;funkčný (bežný + top);1225;26;4,2
 PS5 Pro;✅ bežný;1000;13;3,5
 PS5 Pro;⭐ top / záruka;1250;13;4,2
 PS5 Slim Digital;funkčný (bežný + top);690;6;5,7
-PS5 Slim s mechanikou;funkčný (bežný + top);680;59;4,3
-PS5 Slim s mechanikou;✅ bežný;670;39;3,9
+PS5 Slim s mechanikou;funkčný (bežný + top);680;60;4,3
+PS5 Slim s mechanikou;✅ bežný;675;40;4,1
 PS5 Slim s mechanikou;⭐ top / záruka;725;20;4,4
 PS5 Slim s mechanikou;🆕 nový;775;14;4,1
 PS5 s mechanikou;funkčný (bežný + top);620;94;3,9
@@ -33,9 +33,9 @@ PS5 s mechanikou;🆕 nový;700;5;2,8
 Xbox Series X;funkčný (bežný + top);680;8;7,2
 Xbox Series X;✅ bežný;675;7;6,7
 Mac mini M4;funkčný (bežný + top);700;5;6,8
-MacBook Air M1;funkčný (bežný + top);430;24;4,8
+MacBook Air M1;funkčný (bežný + top);430;25;5,3
 MacBook Air M1;✅ bežný;415;14;5,9
-MacBook Air M1;⭐ top / záruka;435;10;4,4
+MacBook Air M1;⭐ top / záruka;440;11;5,2
 MacBook Air M1;konfigurácia 8/256;405;10;4,4
 MacBook Air M1;konfigurácia SSD 256;445;6;5,8
 MacBook Air M2;funkčný (bežný + top);665;16;4,1
@@ -81,7 +81,7 @@ Galaxy S25;funkčný (bežný + top);450;18;5,2
 Galaxy S25;✅ bežný;420;11;4,4
 Galaxy S25;⭐ top / záruka;470;7;6,7
 Galaxy S25;konfigurácia 256 GB;450;11;3,8
-Galaxy S25 FE;funkčný (bežný + top);385;6;2,4
+Galaxy S25 FE;funkčný (bežný + top);380;7;3,5
 Galaxy S25 Ultra;funkčný (bežný + top);650;23;4,6
 Galaxy S25 Ultra;⭐ top / záruka;650;10;3,9
 Galaxy S25 Ultra;✅ bežný;650;13;6,6
@@ -155,24 +155,24 @@ iPhone 14 Pro Max 256 GB;✅ bežný;310;10;4,3
 iPhone 15 128 GB;funkčný (bežný + top);350;32;4,2
 iPhone 15 128 GB;✅ bežný;335;16;4,0
 iPhone 15 128 GB;⭐ top / záruka;385;16;4,2
-iPhone 15 256 GB;funkčný (bežný + top);440;5;10,6
+iPhone 15 256 GB;funkčný (bežný + top);420;6;7,9
 iPhone 15 256 GB;✅ bežný;440;5;10,6
 iPhone 15 Pro 128 GB;funkčný (bežný + top);475;34;5,5
 iPhone 15 Pro 128 GB;✅ bežný;445;16;6,9
 iPhone 15 Pro 128 GB;⭐ top / záruka;505;18;5,1
-iPhone 15 Pro 256 GB;funkčný (bežný + top);500;26;5,1
+iPhone 15 Pro 256 GB;funkčný (bežný + top);500;27;5,3
 iPhone 15 Pro 256 GB;✅ bežný;500;20;5,3
-iPhone 15 Pro 256 GB;⭐ top / záruka;550;6;4,8
+iPhone 15 Pro 256 GB;⭐ top / záruka;550;7;5,7
 iPhone 15 Pro 512 GB;funkčný (bežný + top);540;6;8,2
-iPhone 15 Pro Max 256 GB;funkčný (bežný + top);530;31;5,4
+iPhone 15 Pro Max 256 GB;funkčný (bežný + top);540;32;5,5
 iPhone 15 Pro Max 256 GB;✅ bežný;500;17;5,1
-iPhone 15 Pro Max 256 GB;⭐ top / záruka;580;14;6,3
+iPhone 15 Pro Max 256 GB;⭐ top / záruka;580;15;6,6
 iPhone 16 128 GB;funkčný (bežný + top);500;37;5,3
 iPhone 16 128 GB;⭐ top / záruka;500;24;5,4
 iPhone 16 128 GB;✅ bežný;490;13;5,3
 iPhone 16 256 GB;funkčný (bežný + top);530;5;2,6
-iPhone 16 Pro 128 GB;funkčný (bežný + top);600;33;5,6
-iPhone 16 Pro 128 GB;⭐ top / záruka;620;23;5,7
+iPhone 16 Pro 128 GB;funkčný (bežný + top);600;34;5,7
+iPhone 16 Pro 128 GB;⭐ top / záruka;620;24;5,8
 iPhone 16 Pro 128 GB;✅ bežný;580;10;5,3
 iPhone 16 Pro 256 GB;funkčný (bežný + top);650;39;5,6
 iPhone 16 Pro 256 GB;✅ bežný;650;19;6,4
@@ -195,9 +195,9 @@ iPhone 17 Pro 256 GB;⭐ top / záruka;900;35;5,2
 iPhone 17 Pro 256 GB;🆕 nový;1050;9;5,8
 iPhone 17 Pro 512 GB;funkčný (bežný + top);1000;10;4,6
 iPhone 17 Pro 512 GB;⭐ top / záruka;1000;7;5,0
-iPhone 17 Pro Max 256 GB;funkčný (bežný + top);970;34;4,1
+iPhone 17 Pro Max 256 GB;funkčný (bežný + top);970;35;4,1
 iPhone 17 Pro Max 256 GB;✅ bežný;990;12;4,3
-iPhone 17 Pro Max 256 GB;⭐ top / záruka;965;22;4,0
+iPhone 17 Pro Max 256 GB;⭐ top / záruka;970;23;4,1
 iPhone 17 Pro Max 256 GB;🆕 nový;1150;5;5,2
 iPhone 17 Pro Max 512 GB;funkčný (bežný + top);1040;12;6,1
 iPhone 17 Pro Max 512 GB;⭐ top / záruka;1080;7;5,7
@@ -207,10 +207,10 @@ iPhone 18 Pro 256 GB;funkčný (bežný + top);1225;12;4,6
 iPhone 18 Pro 256 GB;✅ bežný;1250;9;5,8
 iPhone 18 Pro 256 GB;🆕 nový;1250;17;5,0
 iPhone 18 Pro 512 GB;🆕 nový;1450;6;6,3
-iPhone 18 Pro Max 256 GB;funkčný (bežný + top);1345;16;4,9
+iPhone 18 Pro Max 256 GB;funkčný (bežný + top);1350;17;5,3
 iPhone 18 Pro Max 256 GB;✅ bežný;1340;10;4,6
-iPhone 18 Pro Max 256 GB;🆕 nový;1400;9;3,7
-iPhone 18 Pro Max 256 GB;⭐ top / záruka;1345;6;6,5
+iPhone 18 Pro Max 256 GB;🆕 nový;1390;8;3,6
+iPhone 18 Pro Max 256 GB;⭐ top / záruka;1350;7;6,2
 iPhone Air 256 GB;funkčný (bežný + top);600;27;5,6
 iPhone Air 256 GB;⭐ top / záruka;610;13;4,4
 iPhone Air 256 GB;✅ bežný;595;14;7,1
