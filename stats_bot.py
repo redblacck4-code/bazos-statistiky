@@ -1077,6 +1077,12 @@ if __name__ == "__main__":
         process_flips()
         scan()
         export()
+        try:                                          # Heureka: telefón nahrá ceny, tu sa skontroluje zlacnenie
+            _sp = sold_prices(load(LISTINGS, {}), time.time())
+            H.check_alerts(telegram, DATA / "heureka_alerts.json",
+                           {k: x["cena"] for k, x in _sp.items() if "cena" in x}, esc)
+        except Exception as e:
+            print(f"[!] heureka upozornenia: {e}", file=sys.stderr)
     elif mode == "report":
         telegram(build_report(send=True))
         export()
