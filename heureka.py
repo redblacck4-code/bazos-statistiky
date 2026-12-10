@@ -1,5 +1,10 @@
 """Heureka – ceny NOVÝCH kusov v obchodoch (raz denne, o polnoci).
 
+BEŽÍ NA TELEFÓNE (Termux, spolu s Bazoš strážcom) – Heureka blokuje servery GitHubu (HTTP 403).
+Telefón výsledok nahrá do repozitára bazos-strazca (heureka.json) a štatistický bot na GitHube
+si ho odtiaľ prečíta do nedeľného prehľadu a pre stránku Flip ceny.
+  ručne:  python heureka.py
+
 Keď obchody zlacnia, bazárové ceny idú o pár dní / týždňov za nimi. Tento modul:
   - každý deň zistí najnižšiu cenu nového kusu na heureka.sk pre sledované modely,
   - uloží ju do data/heureka.json (história po dňoch),
@@ -7,16 +12,17 @@ Keď obchody zlacnia, bazárové ceny idú o pár dní / týždňov za nimi. Ten
   - do nedeľného prehľadu dodá časť „Heureka – nové kusy“.
 Ak sa niektorý model nenájde, uloží stránku do data/heureka_debug/ (na opravu parsera).
 """
-import json, random, re, statistics, time
+import json, os, random, re, statistics, sys, time
 from pathlib import Path
 from urllib.parse import quote_plus
 
 import requests
 from bs4 import BeautifulSoup
 
-DATA = Path(__file__).with_name("data")
-FILE = DATA / "heureka.json"
-DEBUG = DATA / "heureka_debug"
+FILE = Path(os.getenv("HEUREKA_FILE") or Path(__file__).with_name("heureka_data.json"))   # lokálne (iné meno ako na GitHube, aby git pull nekolidoval)
+DEBUG = FILE.with_name("heureka_debug")
+URL = "https://raw.githubusercontent.com/redblacck4-code/bazos-strazca/main/heureka.json"
+SOLD_URL = "https://raw.githubusercontent.com/redblacck4-code/bazos-statistiky/main/data/predajne_ceny.json"
 DROP_PCT = 5            # upozornenie, keď cena klesne aspoň o toľko % oproti priemeru posledných 7 dní
 KEEP_DAYS = 400
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -113,8 +119,22 @@ def fetch(session, q):
     return r.status_code, r.text, r.url
 
 
+def _load():
+    """Lokálny súbor (telefón), inak z GitHubu (štatistický bot)."""
+    if FILE.exists():
+        return json.loads(FILE.read_text(encoding="utf-8"))
+    try:
+        r = requests.get(URL, timeout=20)
+        return r.json() if r.status_code == 200 else {}
+    except Exception:
+        return {}
+
+
 def survey(sold_prices=None, telegram=None, esc=lambda s: s):
     """Denný prieskum. sold_prices = {kľúč: bazárová predajná cena} na kontrolu nezmyslov."""
+    if os.getenv("GITHUB_ACTIONS"):
+        print("Heureka blokuje servery GitHubu – prieskum robí telefón (python heureka.py).")
+        return []
     sold_prices = sold_prices or {}
     db = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {"dni": {}, "alert": {}}
     today = time.strftime("%Y-%m-%d")
@@ -170,9 +190,7 @@ def survey(sold_prices=None, telegram=None, esc=lambda s: s):
 
 def weekly_lines(sold_prices=None, esc=lambda s: s):
     """Riadky do nedeľného prehľadu: cena nového kusu, zmena za 7 dní, koľko stojí bazár."""
-    if not FILE.exists():
-        return []
-    db = json.loads(FILE.read_text(encoding="utf-8"))
+    db = _load()
     days = sorted(db.get("dni", {}))
     if not days:
         return []
@@ -191,11 +209,63 @@ def weekly_lines(sold_prices=None, esc=lambda s: s):
 
 def web(days=120):
     """História pre stránku Flip ceny: {kľúč: [[dátum, cena], ...]}."""
-    if not FILE.exists():
-        return {}
-    d = json.loads(FILE.read_text(encoding="utf-8")).get("dni", {})
+    d = _load().get("dni", {})
     out = {}
     for day in sorted(d)[-days:]:
         for k, p in d[day].items():
             out.setdefault(k, []).append([day, p])
     return out
+
+
+# ---------------------------------------------------------------- spustenie na telefóne
+def _load_env():
+    """Tokeny zo štartovacieho skriptu Bazoš strážcu (TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, GH_TOKEN)."""
+    try:
+        for ln in open(os.path.expanduser("~/.termux/boot/strazca.sh"), encoding="utf-8"):
+            m = re.match(r"\s*export\s+([A-Z_]+)=(.*)$", ln.strip())
+            if m and not os.getenv(m.group(1)):
+                os.environ[m.group(1)] = m.group(2).strip().strip("'\"")
+    except OSError:
+        pass
+
+
+def _telegram(text):
+    tok = (os.getenv("TELEGRAM_TOKEN") or "").strip("'\" ")
+    chat = (os.getenv("TELEGRAM_CHAT_ID") or "").strip("'\" ")
+    if tok and chat:
+        requests.post(f"https://api.telegram.org/bot{tok}/sendMessage",
+                      data={"chat_id": chat, "text": text, "parse_mode": "HTML"}, timeout=20)
+    else:
+        print(text)
+
+
+def _push():
+    """Nahrá heureka.json do repozitára bazos-strazca (rovnaký GH_TOKEN ako prieskum cien)."""
+    import base64
+    token = (os.getenv("GH_TOKEN") or "").strip("'\" ")
+    if not token or not FILE.exists():
+        return "GH_TOKEN nie je nastavený – neuložené na GitHub"
+    url = "https://api.github.com/repos/redblacck4-code/bazos-strazca/contents/heureka.json"
+    h = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+    try:
+        r = requests.get(url, headers=h, timeout=20)
+        body = {"message": f"heureka {time.strftime('%d.%m.%Y')}",
+                "content": base64.b64encode(FILE.read_bytes()).decode()}
+        if r.status_code == 200:
+            body["sha"] = r.json().get("sha")
+        r = requests.put(url, headers=h, json=body, timeout=30)
+        return "nahrané na GitHub ✅" if r.status_code in (200, 201) else f"GitHub chyba {r.status_code}"
+    except requests.RequestException as e:
+        return f"GitHub chyba: {e.__class__.__name__}"
+
+
+if __name__ == "__main__":
+    _load_env()
+    try:
+        sold = {k: x["cena"] for k, x in requests.get(SOLD_URL, timeout=20).json().get("ceny", {}).items() if "cena" in x}
+    except Exception:
+        sold = {}
+    log = survey(sold, _telegram)
+    print("\n" + _push())
+    if "--test" in sys.argv:                       # pri ručnom teste pošli výsledok aj do Telegramu
+        _telegram("🛒 <b>Heureka test</b>\n" + "\n".join(log[:40]))
