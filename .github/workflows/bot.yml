@@ -65,7 +65,7 @@ jobs:
       - name: Denná záloha dát do repozitára
         run: |
           H=$(date -u +%H)
-          if [ "$H" = "02" ] || [ "$H" = "03" ] || [ "${{ inputs.zapis }}" = "true" ] || [ "${{ github.event.schedule }}" = "7 18 * * 0" ] || [ "${{ github.event.schedule }}" = "2 23 * * *" ]; then
+          if [ "$H" = "02" ] || [ "$H" = "03" ] || [ "$H" = "21" ] || [ "${{ inputs.zapis }}" = "true" ] || [ "${{ github.event.schedule }}" = "7 18 * * 0" ] || [ "${{ github.event.schedule }}" = "2 23 * * *" ]; then
             git config user.name "stats-bot"
             git config user.email "stats-bot@users.noreply.github.com"
             git add data
