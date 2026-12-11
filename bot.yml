@@ -4,13 +4,14 @@ on:
   schedule:
     # zber dát (každé 2 h) a flipy (každých 20 min) spúšťa cron-job.org – GitHub plánovač je nespoľahlivý
     - cron: "7 18 * * 0"       # týždenný prehľad – nedeľa 19:07 (v zime) / 20:07 (v lete) slovenského času
+    - cron: "2 23 * * *"       # Heureka – ceny nových kusov, každý deň o ~00:02 (v zime) slovenského času
   workflow_dispatch:
     inputs:
       mode:
         description: "scan = zber dát, report = poslať prehľad, flips = spracovať správy o flipoch"
         default: scan
         type: choice
-        options: [scan, report, flips]
+        options: [scan, report, flips, heureka]
       zapis:
         description: "zapísať tabuľky do repozitára hneď"
         default: true
@@ -50,6 +51,7 @@ jobs:
         run: |
           MODE=scan
           if [ "${{ github.event.schedule }}" = "7 18 * * 0" ]; then MODE=report; fi
+          if [ "${{ github.event.schedule }}" = "2 23 * * *" ]; then MODE=heureka; fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then MODE="${{ inputs.mode }}"; fi
           echo "Režim: $MODE"
           python stats_bot.py $MODE
@@ -63,7 +65,7 @@ jobs:
       - name: Denná záloha dát do repozitára
         run: |
           H=$(date -u +%H)
-          if [ "$H" = "02" ] || [ "$H" = "03" ] || [ "${{ inputs.zapis }}" = "true" ] || [ "${{ github.event.schedule }}" = "7 18 * * 0" ]; then
+          if [ "$H" = "02" ] || [ "$H" = "03" ] || [ "$H" = "21" ] || [ "${{ inputs.zapis }}" = "true" ] || [ "${{ github.event.schedule }}" = "7 18 * * 0" ] || [ "${{ github.event.schedule }}" = "2 23 * * *" ]; then
             git config user.name "stats-bot"
             git config user.email "stats-bot@users.noreply.github.com"
             git add data
