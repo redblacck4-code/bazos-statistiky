@@ -10,7 +10,7 @@ iPhone 16e;128 GB;360;420;31;16;3,1;33
 iPhone 12 mini;256 GB;150;180;17;25;2,8;9
 iPhone 12 Pro Max;128 GB;190;260;51;7;4,6;51
 iPhone 13;;150;205;41;8;3,2;30
-iPhone 14 Pro Max;256 GB;320;400;52;6;4,7;106
+iPhone 14 Pro Max;256 GB;320;400;52;6;4,7;105
 iPhone 14 Pro;256 GB;300;400;72;4;5,6;84
 PS5 Slim s mechanikou;;630;740;59;5;4,4;247
 Galaxy S24 Ultra;512 GB;500;600;58;5;5,4;29
@@ -48,16 +48,16 @@ iPhone 17 Pro;256 GB;850;940;24;2;6,1;221
 iPhone 15 Pro;128 GB;445;500;20;3;5,3;233
 iPhone 14;256 GB;230;255;7;7;6,7;16
 iPhone 13 Pro Max;128 GB;290;330;17;3;6,2;48
-iPhone 13;128 GB;190;230;23;2;5,1;363
-iPhone 17 Pro Max;256 GB;950;1030;8;6;4,3;153
-iPhone 16;128 GB;470;525;18;2;5,3;160
+iPhone 13;128 GB;190;230;23;2;5,2;363
+iPhone 17 Pro Max;256 GB;950;1030;8;6;4,3;154
+iPhone 16;128 GB;470;525;18;2;5,4;160
 Galaxy S26;256 GB;580;640;16;2;6,1;61
 iPhone 16 Pro;128 GB;580;640;15;2;5,9;271
 iPhone 15 Pro Max;256 GB;530;600;27;1;5,5;276
 iPhone 14;128 GB;240;270;11;2;4,6;322
 Galaxy S26 Ultra;512 GB;920;1000;9;2;4,2;66
 Apple Watch Series 12;;350;380;2;6;4,4;41
-iPhone 16 Pro Max;256 GB;670;740;18;1;5,5;211
+iPhone 16 Pro Max;256 GB;670;740;18;1;5,6;209
 Xbox Series X;;650;700;0;11;7,2;21
 iPhone 13 Pro;128 GB;250;300;29;0;5,2;163
 iPhone 14 Pro Max;1 TB;580;600;-22;0;9,7;12
@@ -66,7 +66,7 @@ iPhone 14 Pro;1 TB;500;500;-35;0;6,5;9
 iPhone 13 mini;128 GB;200;220;6;0;5,9;163
 Galaxy S25;128 GB;400;450;18;0;5,9;10
 Galaxy Z Fold 8 Ultra;256 GB;1280;1280;-90;0;4,3;9
-Galaxy Z Flip 6;256 GB;340;350;-14;0;9,4;16
+Galaxy Z Flip 6;256 GB;340;350;-14;0;9,4;15
 Apple Watch Ultra 2;;340;360;-6;0;8,7;115
 Apple Watch Series 10;;200;235;20;0;9,3;55
 Apple Watch Ultra;;220;275;35;0;10,7;58
@@ -103,7 +103,7 @@ iPhone 13 mini;256 GB;220;250;12;0;8,5;22
 Apple Watch Series 8;;100;125;16;0;8,8;34
 MacBook Air M1;SSD 256;380;455;43;0;6,3;12
 iPhone 14 Plus;256 GB;280;300;-2;0;9,5;10
-Galaxy S25 Ultra;256 GB;600;630;-16;0;4,7;34
+Galaxy S25 Ultra;256 GB;600;620;-23;0;4,7;33
 Apple Watch Series 9;;130;180;37;0;8,7;34
 iPhone 16e;;380;455;43;0;5,3;8
 Galaxy S23+;256 GB;310;330;-3;0;8,2;15
@@ -117,7 +117,7 @@ Garmin Fenix 7 Pro;;300;350;25;0;5,7;11
 iPhone 12 mini;;140;150;0;10;1,7;11
 Apple Watch Ultra 3;;470;500;-4;3;3,3;43
 iPhone 18 Pro;256 GB;1200;1280;-9;2;5,0;144
-iPhone 18 Pro Max;256 GB;1350;1430;-20;1;4,7;96
+iPhone 18 Pro Max;256 GB;1350;1430;-20;1;4,7;95
 iPhone 18 Pro Max;512 GB;1550;1650;-16;3;4,7;44
 Galaxy S24;256 GB;300;310;-11;6;4,3;28
 Galaxy S23;128 GB;250;260;-9;12;4,6;9
