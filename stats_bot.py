@@ -471,7 +471,9 @@ def scan():
                     break
             if last_ids is None:
                 continue                           # zablokované hľadanie – jeho inzeráty teraz neoverujeme
-            thresholds[key] = min(last_ids) if last_ids else 0
+            # hranica = 25. percentil ID na poslednej strane – pár topovaných starých inzerátov ju nestiahne dole
+            # (inak by sa medzi kandidátov dostali tisíce aktívnych inzerátov, ktoré sú len ďalej ako 8. strana)
+            thresholds[key] = sorted(last_ids)[len(last_ids) // 4] if last_ids else 0
         if not seen:
             raise Blocked("žiadne hľadanie neprešlo")
 
@@ -482,10 +484,15 @@ def scan():
         cands = [(i, r) for i, r in db.items()
                  if not r.get("g") and i not in seen
                  and any(k in thresholds and int(i) >= thresholds[k] for k in r.get("k", []))]
-        cands.sort(key=lambda x: x[1]["l"])
+        # najprv tie, ktoré z výsledkov vypadli najnedávnejšie (čerstvé predaje – dôležité pre rýchlosť predaja),
+        # zvyšok miest pre najdlhšie neoverené (aby sa časom prešli všetky)
+        # („v“ = kedy sme detail naposledy overili; overené aktívne, ktoré odvtedy neboli vo výsledkoch, už nie sú „čerstvé“)
+        fresh = sorted((c for c in cands if c[1].get("v", 0) < c[1]["l"]), key=lambda x: -x[1]["l"])[:MAX_DETAIL * 2 // 3]
+        ids = {i for i, _ in fresh}
+        old = [c for c in sorted(cands, key=lambda x: x[1]["l"]) if c[0] not in ids][:MAX_DETAIL - len(fresh)]
         meta["fails"], meta["warned"] = 0, False      # zoznamy prešli – zber je v poriadku
         gone, checked, streak = 0, 0, 0
-        for i, r in cands[:MAX_DETAIL]:
+        for i, r in fresh + old:
             try:
                 res = is_gone(r["u"])
             except Blocked as e:                       # overovanie detailu zlyhalo – zber dát tým nezahadzuj
@@ -501,7 +508,7 @@ def scan():
                 r["g"] = now
                 gone += 1
             elif res is False:
-                r["l"] = now
+                r["l"] = r["v"] = now
         batch = mark_batches(db, now)
         relist = link_relists(db, now)
         meta["detail"] = {"doplnena_pamat": filled, "hromadne_zmazane": batch, "znovu_pridane": relist, "cas": time.strftime("%d.%m. %H:%M"), "zablokovane_hladania": blocked_q, "kandidatov": len(cands), "overenych": checked,
