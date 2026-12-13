@@ -45,12 +45,17 @@ QUERIES += [("applewatch", "mobil", "apple watch", 50), ("garmin", "mobil", "gar
 QUERIES += [(q.replace(" ", ""), "pc", q, 150) for q in ("macbook air", "macbook pro", "mac mini", "imac")]
 QUERIES += [(q.replace(" ", ""), "pc", q, 120) for q in
             ("ps5", "playstation 5", "xbox series x")]
+# Windows notebooky (od 12/2026): herné s RTX a firemné rady
+QUERIES += [(q.replace(" ", ""), "pc", q, 150, 3) for q in      # len 3 strany – nech Bazoš nebrzdí ostatné hľadania
+            ("notebook rtx", "legion", "rog strix", "tuf gaming", "thinkpad", "latitude", "elitebook")]
 SKIP_MODELS = ("Nintendo", "Steam Deck")      # nesledujeme – takmer sa nepredávajú
 
 CATEGORY = [("iPhone", "iPhone"), ("MacBook", "MacBook"), ("Mac mini", "Mac"), ("iMac", "Mac"),
             ("Galaxy", "Samsung"), ("Apple Watch", "Apple Watch"), ("AirPods", "Ostatné"), ("iPad", "Ostatné"),
             ("Garmin", "Garmin"), ("PS5", "Konzoly"), ("Xbox", "Konzoly"), ("Steam Deck", "Konzoly"),
-            ("Nintendo", "Konzoly"), ("DualSense", "Konzoly")]
+            ("Nintendo", "Konzoly"), ("DualSense", "Konzoly"),
+            ("Notebook RTX", "Herné notebooky"), ("ThinkPad", "Firemné notebooky"), ("Dell Latitude", "Firemné notebooky"),
+            ("HP EliteBook", "Firemné notebooky")]
 
 
 class Blocked(Exception):
@@ -89,6 +94,10 @@ def classify(title, snippet=""):
     """(model, kapacita alebo None, orientačná cena) alebo None – len funkčné kusy, bez príslušenstva."""
     title, snippet = normalize(title), normalize(snippet or "")
     full = f"{title} {snippet}"
+    if not (M.HARD_EXCLUDE.search(full) or M.PHOTO_SCAM.search(full) or M.TITLE_PHOTO.search(title)):
+        nb = M.notebook_estimate(title, full)          # Lenovo/ASUS notebooky – pred filtrom „iná značka telefónu“
+        if nb:
+            return nb[0], None, nb[1]
     if M.OTHER_BRAND.search(title) and not M.OUR_BRAND.search(title):
         return None
     if (M.HARD_EXCLUDE.search(full) or M.PHOTO_SCAM.search(full) or M.TITLE_PHOTO.search(title)
@@ -411,17 +420,18 @@ def scan():
     db = load(LISTINGS, {})
     meta = load(META, {"fails": 0, "warned": False})
     seeding = not db                     # úplne prvý beh: inzeráty už existovali, čas predaja sa nepočíta
+    known_keys = {k for r in db.values() for k in r.get("k", [])}   # nové hľadanie (napr. notebooky) = jeho prvý beh je tiež „seeding“
     now = time.time()
     seen, thresholds, new, changed = set(), {}, 0, 0
     blocked_q, streak_q = [], 0
     try:
-        for key, sec, q, cena_od in QUERIES:
+        for key, sec, q, cena_od, *opt in QUERIES:
             base = f"https://{sec}.bazos.sk"
             last_ids = []
             if streak_q >= 2:                      # Bazoš brzdí – zvyšné hľadania nechaj na ďalší beh
                 blocked_q.append(key)
                 continue
-            for p in range(MAX_PAGES):
+            for p in range(opt[0] if opt else MAX_PAGES):
                 off = f"{p * 20}/" if p else ""
                 url = f"{base}/{off}?hledat={requests.utils.quote(q)}&hlokalita=&humkreis=&cenaod={cena_od}&cenado="
                 try:
@@ -462,7 +472,7 @@ def scan():
                         continue                   # diely, preklepy, nezmysly
                     db[it["id"]] = {"m": model, "gb": gb, "t": it["title"][:80], "u": it["url"],
                                     "p": it["price"], "p0": it["price"], "f": now, "l": now, "g": None,
-                                    "k": [key], "x": 1 if seeding else 0, "h": fingerprint(it),
+                                    "k": [key], "x": 1 if seeding or key not in known_keys else 0, "h": fingerprint(it),
                                     "st": condition(it["title"], it["snippet"])}
                     new += 1
                 last_ids = [int(i["id"]) for i in items]

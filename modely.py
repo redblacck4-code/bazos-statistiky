@@ -202,3 +202,37 @@ def console_estimate(title):
         if "oled" in t:
             return CONSOLE_VALUES["switch_oled"]
     return None
+
+
+# ---------------------------------------------------------------- Windows notebooky (len štatistiky, december 2026)
+# Herné podľa grafiky RTX, firemné podľa radu. Hodnota = orientačná bazárová cena (na odfiltrovanie nezmyslov).
+NB_GPU = {"3050": 450, "3060": 600, "3070": 750, "3080": 900, "4050": 650, "4060": 750, "4070": 950,
+          "4080": 1350, "4090": 1800, "5050": 750, "5060": 950, "5070": 1200, "5080": 1700, "5090": 2400}
+NB_GAMING = re.compile(r"notebook|laptop|ntb\b|legion|\brog\b|strix|zephyrus|\btuf\b|nitro|predator|omen|victus|"
+                       r"katana|stealth|raider|vector|\bgf63\b|alienware|aorus|scar|loq\b|helios", re.I)
+NB_BUSINESS = [
+    (r"thinkpad\s*x1|x1\s*carbon|x1\s*yoga", "ThinkPad X1", 450),
+    (r"thinkpad\s*t\s?\d{2,3}", "ThinkPad T", 330),
+    (r"thinkpad\s*p\s?\d{2}", "ThinkPad P", 500),
+    (r"thinkpad\s*(x\s?\d{2,3}|l\s?\d{2,3}|e\s?\d{2,3})", "ThinkPad X/L/E", 260),
+    (r"latitude", "Dell Latitude", 300),
+    (r"elitebook", "HP EliteBook", 300),
+]
+NB_JUNK = re.compile(r"nabíja|nabija|adaptér|adapter|zdroj\b|batéri|bateri|klávesnic|klavesnic|matric|displej\s+(na|pre)|"
+                     r"základn\w*\s+dosk|zakladn\w*\s+dosk|grafick\w*\s+kart|\bgpu\b\s*(na|pre)|pc\s*zostav|zostava|počítač|pocitac|"
+                     r"stolov|desktop|\bskrin|monitor|taška|taska|batoh|chladiaca|podložk|dock|kúpim|kupim|hľadám|hladam|"
+                     r"vymením\s+za|na\s*diely|nefunk|nezapne|rozbit|prask", re.I)
+
+
+def notebook_estimate(title, full):
+    """(model, hodnota) pre Windows notebook alebo None. Herné: 'Notebook RTX 4060', firemné: rad."""
+    t, f = title.lower(), full.lower()
+    if NB_JUNK.search(t):
+        return None
+    g = re.search(r"rtx\s*-?\s*(30[5-8]0|40[5-9]0|50[5-9]0)(\s*ti)?", f)
+    if g and NB_GAMING.search(f) and g.group(1) in NB_GPU:
+        return f"Notebook RTX {g.group(1)}", NB_GPU[g.group(1)]
+    for rx, name, value in NB_BUSINESS:
+        if re.search(rx, t):
+            return name, value
+    return None
