@@ -1,108 +1,131 @@
-﻿Model;2026-11-29;2026-12-07
-Apple Watch SE;110;120
-Apple Watch Series 10;230;230
-Apple Watch Series 11;300;290
-Apple Watch Series 12;360;360
-Apple Watch Series 8;130;130
-Apple Watch Series 9;185;180
-Apple Watch Ultra;260;270
-Apple Watch Ultra 2;360;370
-Apple Watch Ultra 3;530;530
-Apple Watch Ultra 4;765;750
-Galaxy S23;270;250
-Galaxy S23 FE;245;250
-Galaxy S23 Ultra;350;350
-Galaxy S23+;330;330
-Galaxy S24;300;300
-Galaxy S24 FE;270;270
-Galaxy S24 Ultra;560;600
-Galaxy S24+;425;450
-Galaxy S25;500;500
-Galaxy S25 FE;435;435
-Galaxy S25 Ultra;700;680
-Galaxy S25+;540;650
-Galaxy S26;650;650
-Galaxy S26 FE;600;600
-Galaxy S26 Ultra;950;950
-Galaxy Z Flip 5;290;300
-Galaxy Z Flip 6;350;350
-Galaxy Z Flip 7;550;550
-Galaxy Z Flip 8;755;710
-Galaxy Z Fold 5;460;455
-Galaxy Z Fold 6;400;400
-Galaxy Z Fold 7;820;820
-Galaxy Z Fold 8;1200;1200
-Galaxy Z Fold 8 Ultra;1280;1280
-Garmin Epix 2;290;295
-Garmin Epix Pro;380;370
-Garmin Fenix 7;250;250
-Garmin Fenix 7 Pro;370;370
-Garmin Fenix 7X;300;325
-Garmin Fenix 8;600;580
-Garmin Fenix 9;370;335
-Garmin Fenix 9 Pro;990;1100
-Garmin Forerunner 255;120;160
-Garmin Forerunner 265/570;325;330
-Garmin Forerunner 955;220;220
-Garmin Forerunner 965;310;310
-Garmin Forerunner 970;580;550
-Garmin Instinct 2X/3;235;230
-Garmin Venu 3/X1;250;200
-Mac mini M1;430;435
-Mac mini M2;550;550
-Mac mini M2 Pro;735;670
-Mac mini M4;670;670
-Mac mini M4 Pro;1250;1350
-MacBook Air M1;460;465
-MacBook Air M2;700;700
-MacBook Air M3;825;1200
-MacBook Air M4;900;900
-MacBook Air M5;1150;1150
-MacBook Neo;645;650
-MacBook Pro 13 M1;485;485
-MacBook Pro 13 M2;750;750
-MacBook Pro 14 M3;1000;1000
-MacBook Pro 14 M4;1350;1350
-MacBook Pro 14 M5;1775;1575
-MacBook Pro M1 Pro/Max;835;835
-MacBook Pro M2–M4 Pro/Max;1100;1125
-MacBook Pro M5 Pro/Max;3600;2450
-PS5 Digital;625;625
-PS5 Pro;1260;1250
-PS5 Slim Digital;700;680
-PS5 Slim s mechanikou;700;700
-PS5 s mechanikou;630;620
-Xbox Series X;670;690
-iMac 24 M1;735;750
-iMac 24 M3;1000;1000
-iMac 24 M4;1095;1200
-iPad Air (M);570;570
-iPad Pro (M);;595
-iPhone 12;155;165
-iPhone 12 Pro;190;190
-iPhone 12 Pro Max;235;240
-iPhone 12 mini;170;170
-iPhone 13;235;235
-iPhone 13 Pro;300;300
-iPhone 13 Pro Max;350;360
-iPhone 13 mini;240;230
-iPhone 14;280;270
-iPhone 14 Plus;320;350
-iPhone 14 Pro;400;390
-iPhone 14 Pro Max;400;400
-iPhone 15;380;380
-iPhone 15 Plus;365;380
-iPhone 15 Pro;500;500
-iPhone 15 Pro Max;580;580
-iPhone 16;530;520
-iPhone 16 Plus;600;600
-iPhone 16 Pro;640;630
-iPhone 16 Pro Max;730;730
-iPhone 16e;400;390
-iPhone 17;750;750
-iPhone 17 Pro;950;940
-iPhone 17 Pro Max;1020;1000
-iPhone 17e;525;525
-iPhone 18 Pro;1300;1300
-iPhone 18 Pro Max;1450;1450
-iPhone Air;670;680
+﻿Model;2026-11-29;2026-12-07;2026-12-14
+Apple Watch SE;110;120;110
+Apple Watch Series 10;230;230;230
+Apple Watch Series 11;300;290;300
+Apple Watch Series 12;360;360;360
+Apple Watch Series 8;130;130;130
+Apple Watch Series 9;185;180;180
+Apple Watch Ultra;260;270;260
+Apple Watch Ultra 2;360;370;360
+Apple Watch Ultra 3;530;530;500
+Apple Watch Ultra 4;765;750;750
+Dell Latitude;;;220
+Galaxy S23;270;250;250
+Galaxy S23 FE;245;250;250
+Galaxy S23 Ultra;350;350;370
+Galaxy S23+;330;330;330
+Galaxy S24;300;300;300
+Galaxy S24 FE;270;270;270
+Galaxy S24 Ultra;560;600;600
+Galaxy S24+;425;450;450
+Galaxy S25;500;500;500
+Galaxy S25 FE;435;435;435
+Galaxy S25 Ultra;700;680;655
+Galaxy S25+;540;650;515
+Galaxy S26;650;650;650
+Galaxy S26 FE;600;600;600
+Galaxy S26 Ultra;950;950;950
+Galaxy Z Flip 5;290;300;300
+Galaxy Z Flip 6;350;350;350
+Galaxy Z Flip 7;550;550;540
+Galaxy Z Flip 8;755;710;710
+Galaxy Z Fold 5;460;455;455
+Galaxy Z Fold 6;400;400;400
+Galaxy Z Fold 7;820;820;820
+Galaxy Z Fold 8;1200;1200;1200
+Galaxy Z Fold 8 Ultra;1280;1280;1280
+Garmin Epix 2;290;295;300
+Garmin Epix Pro;380;370;350
+Garmin Fenix 7;250;250;250
+Garmin Fenix 7 Pro;370;370;350
+Garmin Fenix 7X;300;325;300
+Garmin Fenix 8;600;580;570
+Garmin Fenix 9;370;335;320
+Garmin Fenix 9 Pro;990;1100;1100
+Garmin Forerunner 255;120;160;150
+Garmin Forerunner 265/570;325;330;330
+Garmin Forerunner 955;220;220;220
+Garmin Forerunner 965;310;310;310
+Garmin Forerunner 970;580;550;550
+Garmin Instinct 2X/3;235;230;225
+Garmin Venu 3/X1;250;200;225
+HP EliteBook;;;190
+Mac mini M1;430;435;445
+Mac mini M2;550;550;550
+Mac mini M2 Pro;735;670;670
+Mac mini M4;670;670;650
+Mac mini M4 Pro;1250;1350;1350
+MacBook Air M1;460;465;450
+MacBook Air M2;700;700;700
+MacBook Air M3;825;1200;1200
+MacBook Air M4;900;900;900
+MacBook Air M5;1150;1150;1150
+MacBook Neo;645;650;640
+MacBook Pro 13 M1;485;485;550
+MacBook Pro 13 M2;750;750;640
+MacBook Pro 14 M3;1000;1000;1000
+MacBook Pro 14 M4;1350;1350;1375
+MacBook Pro 14 M5;1775;1575;1600
+MacBook Pro M1 Pro/Max;835;835;800
+MacBook Pro M2 Pro/Max;;;1125
+MacBook Pro M2–M4 Pro/Max;1100;1125;1450
+MacBook Pro M3 Pro/Max;;;1200
+MacBook Pro M4 Pro/Max;;;1800
+MacBook Pro M5 Pro/Max;3600;2450;2250
+Notebook RTX 3050;;;500
+Notebook RTX 3060;;;700
+Notebook RTX 3070;;;750
+Notebook RTX 3080;;;800
+Notebook RTX 4050;;;700
+Notebook RTX 4060;;;850
+Notebook RTX 4070;;;1500
+Notebook RTX 4080;;;1625
+Notebook RTX 4090;;;2900
+Notebook RTX 5050;;;790
+Notebook RTX 5060;;;1300
+Notebook RTX 5070;;;1900
+Notebook RTX 5080;;;3730
+Notebook RTX 5090;;;3845
+PS5 Digital;625;625;600
+PS5 Pro;1260;1250;1200
+PS5 Slim Digital;700;680;700
+PS5 Slim s mechanikou;700;700;700
+PS5 s mechanikou;630;620;630
+ThinkPad P;;;480
+ThinkPad T;;;250
+ThinkPad X/L/E;;;280
+ThinkPad X1;;;290
+Xbox Series X;670;690;700
+iMac 24 M1;735;750;750
+iMac 24 M3;1000;1000;1000
+iMac 24 M4;1095;1200;1200
+iPad Air (M);570;570;570
+iPad Pro (M);;595;595
+iPhone 12;155;165;165
+iPhone 12 Pro;190;190;190
+iPhone 12 Pro Max;235;240;260
+iPhone 12 mini;170;170;180
+iPhone 13;235;235;235
+iPhone 13 Pro;300;300;300
+iPhone 13 Pro Max;350;360;330
+iPhone 13 mini;240;230;220
+iPhone 14;280;270;270
+iPhone 14 Plus;320;350;325
+iPhone 14 Pro;400;390;400
+iPhone 14 Pro Max;400;400;420
+iPhone 15;380;380;380
+iPhone 15 Plus;365;380;400
+iPhone 15 Pro;500;500;510
+iPhone 15 Pro Max;580;580;600
+iPhone 16;530;520;520
+iPhone 16 Plus;600;600;600
+iPhone 16 Pro;640;630;650
+iPhone 16 Pro Max;730;730;740
+iPhone 16e;400;390;400
+iPhone 17;750;750;750
+iPhone 17 Pro;950;940;930
+iPhone 17 Pro Max;1020;1000;1000
+iPhone 17e;525;525;525
+iPhone 18 Pro;1300;1300;1300
+iPhone 18 Pro Max;1450;1450;1450
+iPhone Air;670;680;675
