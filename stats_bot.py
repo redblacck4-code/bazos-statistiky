@@ -90,10 +90,15 @@ def normalize(s):
     return s
 
 
+WANTED = re.compile(r"zháňam|zhanam|zháňa|m[aá]m\s+z[aá]ujem|hľad[aá]m|hladam|k[uú]pim|vymen[ií]m|v[yý]mena\s+za|s\s+doplatkom", re.I)
+
+
 def classify(title, snippet=""):
     """(model, kapacita alebo None, orientačná cena) alebo None – len funkčné kusy, bez príslušenstva."""
     title, snippet = normalize(title), normalize(snippet or "")
     full = f"{title} {snippet}"
+    if WANTED.search(title):
+        return None                                   # dopyt / výmena, nie predaj
     if not (M.HARD_EXCLUDE.search(full) or M.PHOTO_SCAM.search(full) or M.TITLE_PHOTO.search(title)):
         nb = M.notebook_estimate(title, full)          # Lenovo/ASUS notebooky – pred filtrom „iná značka telefónu“
         if nb:
@@ -241,9 +246,30 @@ def mark_batches(db, now):
     return marked
 
 
+_ACT_MED = {}         # model -> medián cien aktívnych inzerátov (nastaví load_db)
+
+
+def load_db():
+    """Načíta databázu inzerátov a pripraví mediány aktívnych cien (na odfiltrovanie podozrivo lacných „predajov“)."""
+    db = load(LISTINGS, {})
+    for i in [i for i, r in db.items() if WANTED.search(r.get("t", ""))]:
+        del db[i]                                     # staré dopyty („mám záujem“, „zháňam“) zo zberu pred filtrom
+    act = {}
+    for r in db.values():
+        if not r.get("g"):
+            act.setdefault(r["m"], []).append(r["p"])
+    _ACT_MED.clear()
+    _ACT_MED.update({m: statistics.median(v) for m, v in act.items() if len(v) >= 5})
+    return db
+
+
 def sold(r):
-    """Zmizol a nejde o hromadné zmazanie ani o znovu pridaný inzerát = berieme ako predaný."""
-    return bool(r.get("g")) and not r.get("b") and not r.get("re")
+    """Zmizol a nejde o hromadné zmazanie ani o znovu pridaný inzerát = berieme ako predaný.
+    Podozrivo lacný kus (pod 60 % mediánu aktívnych inzerátov) sa nepočíta – podvodníci a opakované falošné inzeráty."""
+    if not (r.get("g") and not r.get("b") and not r.get("re")):
+        return False
+    med = _ACT_MED.get(r["m"])
+    return not (med and r["p"] < 0.6 * med)
 
 
 def _norm(t):
@@ -417,7 +443,7 @@ def esc(s):
 
 # ---------------------------------------------------------------- scan
 def scan():
-    db = load(LISTINGS, {})
+    db = load_db()
     meta = load(META, {"fails": 0, "warned": False})
     seeding = not db                     # úplne prvý beh: inzeráty už existovali, čas predaja sa nepočíta
     known_keys = {k for r in db.values() for k in r.get("k", [])}   # nové hľadanie (napr. notebooky) = jeho prvý beh je tiež „seeding“
@@ -707,7 +733,7 @@ def best_timing(db, now):
 
 
 def build_report(send):
-    db = load(LISTINGS, {})
+    db = load_db()
     hist = load(HISTORY, {})
     now = time.time()
     if not db:
@@ -1028,7 +1054,7 @@ def speed_data(db, now, start, keep_days=400):
 
 def export():
     """Tabuľky (CSV) – na GitHube sa zobrazia ako tabuľka, otvoríš ich aj v Exceli / Google Sheets."""
-    db = load(LISTINGS, {})
+    db = load_db()
     if not db:
         return
     now = time.time()
@@ -1116,7 +1142,7 @@ if __name__ == "__main__":
         scan()
         export()
         try:                                          # Heureka: telefón nahrá ceny, tu sa skontroluje zlacnenie
-            _sp = sold_prices(load(LISTINGS, {}), time.time())
+            _sp = sold_prices(load_db(), time.time())
             H.check_alerts(telegram, DATA / "heureka_alerts.json",
                            {k: x["cena"] for k, x in _sp.items() if "cena" in x}, esc)
         except Exception as e:
@@ -1128,7 +1154,7 @@ if __name__ == "__main__":
         process_flips()
         export()
     elif mode == "heureka":
-        _db = load(LISTINGS, {})
+        _db = load_db()
         _sp = sold_prices(_db, time.time()) if _db else {}
         H.survey({k: x["cena"] for k, x in _sp.items() if "cena" in x}, telegram, esc)
         export()
