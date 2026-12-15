@@ -101,8 +101,8 @@ Galaxy S24 FE;✅ bežný;265;6;2,8
 Galaxy S24 FE;konfigurácia 128 GB;280;7;3,8
 Galaxy S24 Ultra;funkčný (bežný + top);490;26;5,8
 Galaxy S24 Ultra;✅ bežný;485;14;7,3
-Galaxy S24 Ultra;⭐ top / záruka;490;12;5,2
-Galaxy S24 Ultra;konfigurácia 512 GB;500;8;4,0
+Galaxy S24 Ultra;⭐ top / záruka;490;11;5,7
+Galaxy S24 Ultra;konfigurácia 512 GB;490;7;4,6
 Galaxy S24 Ultra;konfigurácia 256 GB;490;14;6,9
 Galaxy S24+;funkčný (bežný + top);400;8;7,2
 Galaxy S24+;✅ bežný;400;8;7,2
@@ -140,7 +140,7 @@ Galaxy S26 Ultra;konfigurácia 256 GB;895;12;8,4
 Galaxy S26 Ultra;konfigurácia 1 TB;1100;7;7,9
 Galaxy Z Flip 5;funkčný (bežný + top);250;8;4,8
 Galaxy Z Flip 5;✅ bežný;250;8;4,8
-Galaxy Z Flip 6;funkčný (bežný + top);335;10;13,3
+Galaxy Z Flip 6;funkčný (bežný + top);320;11;8,2
 Galaxy Z Flip 6;✅ bežný;300;5;15,8
 Galaxy Z Flip 6;⭐ top / záruka;360;5;8,2
 Galaxy Z Flip 6;konfigurácia 256 GB;325;8;13,3
@@ -159,8 +159,8 @@ Galaxy Z Fold 7;funkčný (bežný + top);820;11;4,1
 Galaxy Z Fold 7;✅ bežný;950;6;5,3
 Galaxy Z Fold 7;⭐ top / záruka;760;5;4,1
 Galaxy Z Fold 7;konfigurácia 512 GB;820;7;4,4
-Galaxy Z Fold 8;funkčný (bežný + top);1200;13;5,5
-Galaxy Z Fold 8;✅ bežný;1250;9;3,8
+Galaxy Z Fold 8;funkčný (bežný + top);1225;14;5,7
+Galaxy Z Fold 8;✅ bežný;1250;10;5,2
 Galaxy Z Fold 8;konfigurácia 256 GB;1100;7;5,7
 Galaxy Z Fold 8 Ultra;funkčný (bežný + top);1450;11;2,8
 Galaxy Z Fold 8 Ultra;✅ bežný;1400;9;7,8
@@ -169,7 +169,7 @@ iPhone 12 128 GB;funkčný (bežný + top);150;17;7,1
 iPhone 12 128 GB;⭐ top / záruka;150;11;4,3
 iPhone 12 128 GB;✅ bežný;155;6;7,3
 iPhone 12 Pro 128 GB;funkčný (bežný + top);200;7;4,8
-iPhone 12 Pro 256 GB;funkčný (bežný + top);220;5;3,5
+iPhone 12 Pro 256 GB;funkčný (bežný + top);195;6;3,6
 iPhone 12 Pro Max 128 GB;funkčný (bežný + top);225;8;8,8
 iPhone 12 Pro Max 128 GB;⭐ top / záruka;250;5;7,8
 iPhone 12 mini 128 GB;funkčný (bežný + top);165;6;7,0
@@ -185,8 +185,8 @@ iPhone 13 Pro 128 GB;⭐ top / záruka;300;21;5,1
 iPhone 13 Pro 128 GB;✅ bežný;265;12;6,0
 iPhone 13 Pro 128 GB;🔧 poškodený;260;9;3,1
 iPhone 13 Pro 128 GB;🔋 batéria pod 85 %;250;8;5,2
-iPhone 13 Pro 256 GB;funkčný (bežný + top);320;11;5,0
-iPhone 13 Pro 256 GB;⭐ top / záruka;330;7;3,9
+iPhone 13 Pro 256 GB;funkčný (bežný + top);320;12;4,9
+iPhone 13 Pro 256 GB;⭐ top / záruka;330;8;3,7
 iPhone 13 Pro Max 128 GB;funkčný (bežný + top);310;8;5,0
 iPhone 13 Pro Max 128 GB;✅ bežný;290;5;3,4
 iPhone 13 Pro Max 256 GB;funkčný (bežný + top);330;10;6,7
@@ -242,8 +242,8 @@ iPhone 16 256 GB;✅ bežný;485;5;2,3
 iPhone 16 256 GB;⭐ top / záruka;550;7;1,3
 iPhone 16 Plus 128 GB;funkčný (bežný + top);550;7;6,2
 iPhone 16 Plus 128 GB;⭐ top / záruka;560;5;6,0
-iPhone 16 Pro 128 GB;funkčný (bežný + top);600;51;5,9
-iPhone 16 Pro 128 GB;⭐ top / záruka;600;37;5,9
+iPhone 16 Pro 128 GB;funkčný (bežný + top);600;53;5,7
+iPhone 16 Pro 128 GB;⭐ top / záruka;620;39;5,8
 iPhone 16 Pro 128 GB;✅ bežný;565;14;5,3
 iPhone 16 Pro 256 GB;funkčný (bežný + top);650;53;5,5
 iPhone 16 Pro 256 GB;✅ bežný;650;22;5,6
@@ -256,9 +256,9 @@ iPhone 16 Pro Max 512 GB;✅ bežný;800;5;9,0
 iPhone 16 Pro Max 512 GB;⭐ top / záruka;700;7;7,5
 iPhone 16e 128 GB;funkčný (bežný + top);395;6;2,6
 iPhone 16e 128 GB;🆕 nový;450;7;5,5
-iPhone 17 256 GB;funkčný (bežný + top);700;35;4,1
+iPhone 17 256 GB;funkčný (bežný + top);700;36;4,1
 iPhone 17 256 GB;🆕 nový;830;9;8,9
-iPhone 17 256 GB;⭐ top / záruka;710;22;4,8
+iPhone 17 256 GB;⭐ top / záruka;700;23;4,1
 iPhone 17 256 GB;✅ bežný;700;13;4,1
 iPhone 17 Pro 256 GB;funkčný (bežný + top);900;70;5,2
 iPhone 17 Pro 256 GB;✅ bežný;890;15;6,2
@@ -280,8 +280,8 @@ iPhone 18 Pro 256 GB;🆕 nový;1250;40;6,7
 iPhone 18 Pro 256 GB;⭐ top / záruka;1220;14;4,7
 iPhone 18 Pro 512 GB;funkčný (bežný + top);1400;6;7,6
 iPhone 18 Pro 512 GB;🆕 nový;1450;10;7,2
-iPhone 18 Pro Max 256 GB;funkčný (bežný + top);1350;18;4,9
-iPhone 18 Pro Max 256 GB;✅ bežný;1350;9;4,6
+iPhone 18 Pro Max 256 GB;funkčný (bežný + top);1350;19;4,8
+iPhone 18 Pro Max 256 GB;✅ bežný;1325;10;4,3
 iPhone 18 Pro Max 256 GB;🆕 nový;1380;21;4,5
 iPhone 18 Pro Max 256 GB;⭐ top / záruka;1350;9;5,8
 iPhone 18 Pro Max 512 GB;funkčný (bežný + top);1600;5;5,8
