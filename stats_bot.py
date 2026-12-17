@@ -402,12 +402,14 @@ def load(path, default):
 
 
 def migrate(db):
-    """MacBook Pro M2–M4 Pro/Max bol jeden model – rozdelí staré záznamy na M2 / M3 / M4 podľa nadpisu."""
+    """Opravy starých záznamov: MacBook Pro M2–M4 Pro/Max rozdelí na M2/M3/M4, Flip 7 FE oddelí od Flip 7."""
     for r in db.values():
         if r.get("m") == "MacBook Pro M2–M4 Pro/Max":
             g = re.search(r"\bm([234])\s*-?\s*(pro|max)\b", r.get("t", ""), re.I)
             if g:
                 r["m"] = f"MacBook Pro M{g.group(1)} Pro/Max"
+        elif r.get("m") == "Galaxy Z Flip 7" and re.search(r"flip\s*7\s*fe\b", r.get("t", ""), re.I):
+            r["m"] = "Galaxy Z Flip 7 FE"                # lacnejší FE model bol do 15.12. zarátaný medzi Flip 7
 
 
 def save(path, obj):

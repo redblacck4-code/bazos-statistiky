@@ -62,6 +62,7 @@ OTHER = [
     (r"z\s*fold\s*7|fold\s*7", "Galaxy Z Fold 7", 900),
     (r"z\s*fold\s*6|fold\s*6", "Galaxy Z Fold 6", 600),
     (r"z\s*fold\s*5|fold\s*5", "Galaxy Z Fold 5", 450),
+    (r"flip\s*7\s*fe\b", "Galaxy Z Flip 7 FE", 340),          # lacnejší model (Exynos) – predaje ~320 €
     (r"z\s*flip\s*7|flip\s*7", "Galaxy Z Flip 7", 560),
     (r"z\s*flip\s*6|flip\s*6", "Galaxy Z Flip 6", 370),
     (r"z\s*flip\s*5|flip\s*5", "Galaxy Z Flip 5", 250),
