@@ -34,7 +34,7 @@ Herné notebooky;Notebook RTX 5060;1300;;16;6;6;3;2;3,1;0;0
 Herné notebooky;Notebook RTX 3060;700;;15;7;7;2;0;;0;14
 Herné notebooky;Notebook RTX 3070;750;;13;5;5;1;0;;0;0
 Herné notebooky;Notebook RTX 5070;1850;;13;4;4;1;0;;0;0
-Herné notebooky;Notebook RTX 3050;550;;12;7;7;6;1;2,0;;29
+Herné notebooky;Notebook RTX 3050;550;;12;7;7;6;1;2,0;;43
 Herné notebooky;Notebook RTX 4050;700;;11;7;7;2;1;0,2;25;14
 Herné notebooky;Notebook RTX 4070;1560;;9;6;6;1;0;;0;17
 Herné notebooky;Notebook RTX 4060;850;;7;2;2;1;0;;0;0
@@ -108,7 +108,7 @@ iPhone;iPhone 13;230;128 GB;119;635;205;30;92;4,1;3;12
 iPhone;iPhone 15 Pro;500;128 GB;109;691;252;39;101;4,8;5;16
 iPhone;iPhone 15 Pro Max;600;256 GB;93;474;157;17;44;4,7;3;15
 iPhone;iPhone 14 Pro;400;128 GB;89;417;138;28;75;4,6;6;10
-iPhone;iPhone 18 Pro;1300;256 GB;88;288;84;69;86;5,5;4;23
+iPhone;iPhone 18 Pro;1300;256 GB;89;289;85;69;86;5,5;4;22
 iPhone;iPhone 14;270;128 GB;85;511;156;25;68;4,0;4;13
 iPhone;iPhone 17 Pro;930;256 GB;83;522;202;51;103;4,2;8;15
 iPhone;iPhone 16 Pro Max;750;256 GB;83;402;129;34;65;5,2;3;19
@@ -122,7 +122,7 @@ iPhone;iPhone 18 Pro Max;1450;256 GB;45;181;49;33;52;4,7;3;30
 iPhone;iPhone Air;685;256 GB;44;119;29;32;43;6,7;8;29
 iPhone;iPhone 13 mini;220;128 GB;40;282;79;26;50;5,2;5;12
 iPhone;iPhone 13 Pro Max;330;128 GB;37;178;68;7;21;6,2;2;7
-iPhone;iPhone 12 Pro;190;128 GB;30;229;58;5;17;5,0;1;13
+iPhone;iPhone 12 Pro;190;128 GB;29;229;58;5;17;5,0;1;13
 iPhone;iPhone 14 Plus;320;128 GB;20;78;27;9;14;7,6;6;18
 iPhone;iPhone 12;165;128 GB;15;138;35;3;22;6,9;2;4
 iPhone;iPhone 12 mini;170;128 GB;15;97;40;1;11;6,3;5;3

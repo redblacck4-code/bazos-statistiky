@@ -1,5 +1,6 @@
 ﻿Model;Variant;Lacné kusy od €;Medián €;Rozdiel €;% predaných do 3 dní;Medián dní;Inzerátov 30 dní
 PS5 Pro;;610;1200;506;8;4,3;128
+iPhone 15 Pro Max;;320;500;145;10;3,6;13
 iPhone 16 Pro;;480;610;86;15;5,2;14
 iPhone 17 Pro;;930;1300;278;3;7,5;66
 PS5 Digital;;500;650;106;8;4,9;29
@@ -22,7 +23,7 @@ iPhone 13;;150;205;41;8;3,2;40
 iPhone 13 Pro;;240;290;32;9;1,8;38
 Galaxy S26;512 GB;590;650;15;18;4,7;11
 Apple Watch Ultra 4;;650;730;29;9;4,5;52
-iPhone 15 Pro;256 GB;470;550;42;6;4,0;232
+iPhone 15 Pro;256 GB;470;550;42;6;4,0;233
 Galaxy S24;;300;350;26;9;5,7;11
 Galaxy S25;128 GB;420;480;26;9;5,9;11
 Galaxy S25 Ultra;512 GB;630;700;22;10;7,0;33
@@ -57,15 +58,15 @@ iPhone 15 Pro;128 GB;445;500;20;5;5,0;363
 Galaxy S26 Ultra;256 GB;790;900;47;2;7,3;62
 iPhone 15 Pro;;450;500;15;6;4,7;53
 Galaxy S26 Ultra;512 GB;900;990;21;5;4,7;98
-iPhone 16 Pro Max;256 GB;670;750;27;3;5,1;312
+iPhone 16 Pro Max;256 GB;670;750;27;3;5,1;313
 MacBook Air M1;8/256;370;430;30;3;5,6;35
 iPhone 16;128 GB;480;530;13;7;5,3;240
 iPhone 12;128 GB;120;165;33;2;6,9;96
 iPhone 13 Pro Max;256 GB;320;370;24;3;6,7;75
 iPhone 15 Pro Max;512 GB;550;620;27;3;5,1;40
 iPhone 15 Pro Max;256 GB;530;600;27;3;4,7;416
-Galaxy S23 Ultra;512 GB;350;400;21;3;6,0;37
 iPhone 13;128 GB;190;230;24;3;4,3;538
+Galaxy S23 Ultra;512 GB;350;400;21;3;6,0;37
 Apple Watch Series 9;;130;170;28;2;8,6;55
 iPhone 13 Pro;128 GB;255;300;23;3;5,0;250
 Apple Watch Series 10;;200;230;15;4;3,7;83
@@ -146,11 +147,10 @@ Galaxy S24;256 GB;300;310;-12;7;5,2;39
 Galaxy S24 FE;128 GB;260;270;-9;9;4,2;11
 iPhone 17 Pro Max;256 GB;950;1005;-15;7;4,1;222
 iPhone 16 Pro Max;512 GB;750;760;-43;4;7,3;57
-iPhone 18 Pro;256 GB;1200;1250;-36;5;5,0;211
+iPhone 18 Pro;256 GB;1200;1250;-36;5;5,0;212
 iPhone 18 Pro Max;256 GB;1350;1400;-48;4;4,6;116
 iPhone 18 Pro;512 GB;1400;1455;-47;5;7,6;51
 Galaxy S26 FE;128 GB;460;470;-24;10;3,5;20
-iPhone 15 Pro Max;;490;500;-25;10;3,6;12
 Galaxy Z Fold 7;256 GB;800;800;-56;6;1,3;19
 iPhone 17 Pro;512 GB;910;950;-26;15;0,8;111
 Galaxy S25 Ultra;1 TB;730;750;-33;14;3,0;14
