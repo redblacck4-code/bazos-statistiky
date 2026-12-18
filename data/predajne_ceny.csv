@@ -60,9 +60,9 @@ Mac mini M1;funkčný (bežný + top);430;5;7,4
 Mac mini M1;✅ bežný;430;5;7,4
 Mac mini M4;funkčný (bežný + top);700;11;6,0
 Mac mini M4;✅ bežný;700;8;8,1
-MacBook Air M1;funkčný (bežný + top);430;42;6,4
+MacBook Air M1;funkčný (bežný + top);430;43;6,2
 MacBook Air M1;✅ bežný;400;21;5,6
-MacBook Air M1;⭐ top / záruka;440;21;6,5
+MacBook Air M1;⭐ top / záruka;445;22;6,4
 MacBook Air M1;konfigurácia 8/256;410;20;5,6
 MacBook Air M1;konfigurácia SSD 256;445;10;6,2
 MacBook Air M2;funkčný (bežný + top);630;25;4,5
@@ -75,7 +75,7 @@ MacBook Air M3;⭐ top / záruka;1000;5;7,0
 MacBook Air M4;funkčný (bežný + top);895;38;5,4
 MacBook Air M4;⭐ top / záruka;895;26;4,7
 MacBook Air M4;✅ bežný;920;12;7,0
-MacBook Air M4;konfigurácia 16/256;895;32;5,4
+MacBook Air M4;konfigurácia 16/256;890;33;5,0
 MacBook Air M5;funkčný (bežný + top);1175;8;4,1
 MacBook Air M5;⭐ top / záruka;1200;5;3,5
 MacBook Air M5;konfigurácia 16/512;1200;5;2,9
@@ -105,10 +105,10 @@ Galaxy S23 Ultra;konfigurácia 512 GB;395;16;7,9
 Galaxy S23 Ultra;konfigurácia 256 GB;320;15;4,5
 Galaxy S23+;funkčný (bežný + top);330;7;8,2
 Galaxy S23+;✅ bežný;335;6;8,2
-Galaxy S24;funkčný (bežný + top);320;46;5,8
+Galaxy S24;funkčný (bežný + top);320;47;5,7
 Galaxy S24;✅ bežný;300;27;6,2
-Galaxy S24;⭐ top / záruka;320;19;5,7
-Galaxy S24;konfigurácia 256 GB;320;19;5,0
+Galaxy S24;⭐ top / záruka;320;20;5,7
+Galaxy S24;konfigurácia 256 GB;315;20;4,8
 Galaxy S24;konfigurácia 128 GB;315;20;8,1
 Galaxy S24 FE;funkčný (bežný + top);270;7;3,3
 Galaxy S24 FE;✅ bežný;260;5;2,8
@@ -121,11 +121,11 @@ Galaxy S24 Ultra;konfigurácia 256 GB;490;15;6,6
 Galaxy S24+;funkčný (bežný + top);390;9;5,5
 Galaxy S24+;✅ bežný;390;9;5,5
 Galaxy S24+;konfigurácia 512 GB;400;6;10,0
-Galaxy S25;funkčný (bežný + top);470;44;5,3
+Galaxy S25;funkčný (bežný + top);470;45;5,5
 Galaxy S25;🆕 nový;520;7;4,7
 Galaxy S25;✅ bežný;450;22;6,8
-Galaxy S25;⭐ top / záruka;475;22;4,8
-Galaxy S25;konfigurácia 256 GB;465;28;5,1
+Galaxy S25;⭐ top / záruka;475;23;5,0
+Galaxy S25;konfigurácia 256 GB;460;29;5,5
 Galaxy S25;konfigurácia 128 GB;475;9;5,2
 Galaxy S25 FE;funkčný (bežný + top);390;15;6,7
 Galaxy S25 FE;⭐ top / záruka;410;10;6,3
@@ -207,8 +207,8 @@ iPhone 13 Pro Max 128 GB;funkčný (bežný + top);300;9;3,4
 iPhone 13 Pro Max 128 GB;✅ bežný;290;5;3,4
 iPhone 13 Pro Max 256 GB;funkčný (bežný + top);330;10;6,7
 iPhone 13 Pro Max 256 GB;✅ bežný;320;7;6,9
-iPhone 13 mini 128 GB;funkčný (bežný + top);230;35;5,1
-iPhone 13 mini 128 GB;⭐ top / záruka;235;25;5,1
+iPhone 13 mini 128 GB;funkčný (bežný + top);230;37;5,1
+iPhone 13 mini 128 GB;⭐ top / záruka;235;27;5,1
 iPhone 13 mini 128 GB;✅ bežný;205;10;5,1
 iPhone 13 mini 128 GB;🔋 batéria pod 85 %;200;6;7,9
 iPhone 13 mini 256 GB;funkčný (bežný + top);200;5;4,3
@@ -235,8 +235,8 @@ iPhone 14 Pro Max 128 GB;🔋 batéria pod 85 %;355;8;5,9
 iPhone 14 Pro Max 256 GB;funkčný (bežný + top);380;23;3,2
 iPhone 14 Pro Max 256 GB;⭐ top / záruka;420;11;3,2
 iPhone 14 Pro Max 256 GB;✅ bežný;310;12;3,4
-iPhone 15 128 GB;funkčný (bežný + top);350;50;4,2
-iPhone 15 128 GB;✅ bežný;330;22;4,0
+iPhone 15 128 GB;funkčný (bežný + top);350;52;4,1
+iPhone 15 128 GB;✅ bežný;325;24;3,7
 iPhone 15 128 GB;⭐ top / záruka;385;28;4,2
 iPhone 15 128 GB;🔋 batéria pod 85 %;340;7;4,5
 iPhone 15 256 GB;funkčný (bežný + top);420;8;5,8
@@ -267,7 +267,7 @@ iPhone 16 Pro 256 GB;✅ bežný;650;24;5,4
 iPhone 16 Pro 256 GB;⭐ top / záruka;650;34;5,1
 iPhone 16 Pro Max 256 GB;funkčný (bežný + top);695;66;5,2
 iPhone 16 Pro Max 256 GB;✅ bežný;670;19;6,3
-iPhone 16 Pro Max 256 GB;⭐ top / záruka;700;47;4,9
+iPhone 16 Pro Max 256 GB;⭐ top / záruka;700;48;4,9
 iPhone 16 Pro Max 512 GB;funkčný (bežný + top);750;13;7,3
 iPhone 16 Pro Max 512 GB;✅ bežný;795;6;7,2
 iPhone 16 Pro Max 512 GB;⭐ top / záruka;700;7;7,5
