@@ -44,12 +44,12 @@ Herné notebooky;Notebook RTX 5080;3500;;4;3;3;0;0;;0;0
 Herné notebooky;Notebook RTX 4080;1500;;2;3;3;1;0;;0;0
 Herné notebooky;Notebook RTX 5090;3845;;1;1;0;0;0;;0;0
 Herné notebooky;Notebook RTX 4090;2900;;1;0;0;0;0;;;
-Konzoly;PS5 s mechanikou;640;;80;428;118;57;170;3,9;13;17
-Konzoly;PS5 Slim s mechanikou;700;;78;430;120;65;177;4,3;13;26
-Konzoly;PS5 Pro;1200;;29;146;41;19;44;4,0;10;32
-Konzoly;PS5 Slim Digital;680;;14;84;28;19;30;3,9;9;25
+Konzoly;PS5 s mechanikou;640;;80;428;118;53;170;3,9;13;17
+Konzoly;PS5 Slim s mechanikou;700;;78;430;120;59;177;4,3;13;26
+Konzoly;PS5 Pro;1200;;29;146;41;17;44;4,0;10;32
+Konzoly;PS5 Slim Digital;680;;14;84;28;17;30;3,9;9;25
 Konzoly;Xbox Series X;695;;4;31;9;7;18;6,1;25;16
-Konzoly;PS5 Digital;600;;3;31;8;7;17;4,9;14;13
+Konzoly;PS5 Digital;600;;3;31;8;6;17;4,9;14;13
 Mac;iMac 24 M1;750;8/256;12;5;2;0;0;;0;20
 Mac;iMac 24 M3;1000;8/256;11;7;2;2;1;7,8;0;14
 Mac;Mac mini M2;550;;9;15;4;0;1;2,7;9;7
@@ -84,7 +84,7 @@ Samsung;Galaxy S24 Ultra;600;512 GB;39;92;22;16;26;6,0;3;20
 Samsung;Galaxy S24;330;256 GB;38;91;28;23;32;5,8;8;19
 Samsung;Galaxy S25;500;256 GB;37;130;28;20;31;5,5;4;36
 Samsung;Galaxy S23 Ultra;370;256 GB;32;89;16;15;26;4,4;8;15
-Samsung;Galaxy S23;250;256 GB;29;67;13;16;33;7,8;4;21
+Samsung;Galaxy S23;250;256 GB;29;67;13;14;33;7,8;4;21
 Samsung;Galaxy Z Fold 7;820;512 GB;26;54;7;6;9;4,7;2;28
 Samsung;Galaxy Z Flip 6;350;256 GB;26;39;12;6;8;5,3;3;18
 Samsung;Galaxy Z Flip 7;540;512 GB;23;44;9;5;8;11,5;0;18
@@ -103,26 +103,26 @@ Samsung;Galaxy S25+;530;512 GB;3;7;1;2;5;3,4;33;14
 Samsung;Galaxy S26 FE;600;256 GB;1;35;0;2;9;3,7;6;37
 Samsung;Galaxy Z Flip 7 FE;325;128 GB;1;8;2;2;3;1,2;29;25
 Samsung;Galaxy S26+;;;0;2;1;1;1;2,7;50;0
-iPhone;iPhone 16 Pro;650;128 GB;133;844;212;29;122;4,7;5;17
-iPhone;iPhone 13;230;128 GB;115;734;218;28;104;3,9;5;14
-iPhone;iPhone 15 Pro;500;128 GB;97;777;227;25;109;4,7;5;15
+iPhone;iPhone 16 Pro;650;128 GB;132;844;212;29;122;4,7;5;17
+iPhone;iPhone 13;230;128 GB;116;735;219;28;104;3,9;5;14
+iPhone;iPhone 15 Pro;500;128 GB;97;777;227;24;109;4,7;5;15
 iPhone;iPhone 16 Pro Max;730;256 GB;96;462;130;19;69;4,9;4;20
-iPhone;iPhone 18 Pro;1300;256 GB;96;353;106;52;102;5,1;7;21
-iPhone;iPhone 14 Pro;390;128 GB;82;483;137;29;85;3,8;7;10
-iPhone;iPhone 15 Pro Max;600;256 GB;80;526;120;16;49;4,5;4;16
-iPhone;iPhone 14;270;128 GB;74;566;127;24;77;3,8;5;13
-iPhone;iPhone 17 Pro;930;256 GB;72;599;181;51;126;3,2;9;15
+iPhone;iPhone 18 Pro;1300;256 GB;94;353;106;52;102;5,1;7;21
+iPhone;iPhone 14 Pro;390;128 GB;82;484;138;29;85;3,8;7;10
+iPhone;iPhone 15 Pro Max;600;256 GB;78;526;120;16;49;4,5;4;16
+iPhone;iPhone 14;270;128 GB;73;566;127;24;77;3,8;5;13
+iPhone;iPhone 17 Pro;930;256 GB;72;599;181;50;126;3,2;9;15
 iPhone;iPhone 13 Pro;300;128 GB;65;493;143;32;82;3,8;6;12
 iPhone;iPhone 15;380;128 GB;65;419;101;11;75;4,6;5;14
-iPhone;iPhone 17 Pro Max;1000;256 GB;62;337;91;14;68;4,1;7;20
-iPhone;iPhone 18 Pro Max;1450;256 GB;56;219;51;28;56;4,6;5;32
+iPhone;iPhone 17 Pro Max;1000;256 GB;62;337;90;14;68;4,1;7;20
+iPhone;iPhone 18 Pro Max;1450;256 GB;56;219;51;26;56;4,6;5;32
 iPhone;iPhone 14 Pro Max;425;256 GB;54;426;105;17;58;3,8;5;15
 iPhone;iPhone 17;780;256 GB;49;298;95;19;51;3,4;6;12
 iPhone;iPhone Air;690;256 GB;48;139;22;19;48;6,7;8;32
 iPhone;iPhone 16;520;128 GB;45;328;81;24;73;3,9;10;19
-iPhone;iPhone 12 Pro;190;128 GB;42;263;67;1;17;5,0;1;12
+iPhone;iPhone 12 Pro;190;128 GB;43;264;68;1;17;5,0;1;12
 iPhone;iPhone 13 mini;220;128 GB;35;310;58;18;54;5,0;6;12
-iPhone;iPhone 13 Pro Max;330;128 GB;31;201;58;7;25;3,8;4;9
+iPhone;iPhone 13 Pro Max;330;128 GB;32;202;59;7;25;3,8;4;9
 iPhone;iPhone 12 mini;170;128 GB;22;119;41;0;11;6,3;4;3
 iPhone;iPhone 12;165;128 GB;16;152;36;1;22;6,9;2;3
 iPhone;iPhone 14 Plus;320;128 GB;16;89;26;8;18;5,7;9;17
