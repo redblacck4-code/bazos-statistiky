@@ -41,7 +41,7 @@ Garmin Venu 3/X1;⭐ top / záruka;200;5;7,8
 Notebook RTX 3050;funkčný (bežný + top);500;7;2,5
 Notebook RTX 3060;funkčný (bežný + top);650;5;5,2
 Notebook RTX 3060;✅ bežný;650;5;5,2
-Notebook RTX 3070;funkčný (bežný + top);900;5;5,0
+Notebook RTX 3070;funkčný (bežný + top);900;6;3,2
 Notebook RTX 5060;funkčný (bežný + top);1200;5;3,0
 Notebook RTX 5060;⭐ top / záruka;1200;5;3,0
 PS5 Digital;funkčný (bežný + top);600;16;5,0
@@ -54,9 +54,9 @@ PS5 Pro;🆕 nový;1250;6;5,2
 PS5 Slim Digital;funkčný (bežný + top);680;27;3,9
 PS5 Slim Digital;⭐ top / záruka;670;22;3,9
 PS5 Slim Digital;✅ bežný;700;5;6,1
-PS5 Slim s mechanikou;funkčný (bežný + top);680;147;4,4
+PS5 Slim s mechanikou;funkčný (bežný + top);680;148;4,3
 PS5 Slim s mechanikou;✅ bežný;655;68;3,9
-PS5 Slim s mechanikou;⭐ top / záruka;700;79;4,7
+PS5 Slim s mechanikou;⭐ top / záruka;695;80;4,6
 PS5 Slim s mechanikou;🆕 nový;850;42;4,2
 PS5 s mechanikou;funkčný (bežný + top);630;166;3,9
 PS5 s mechanikou;✅ bežný;630;84;3,9
@@ -88,8 +88,9 @@ MacBook Air M4;konfigurácia 16/256;890;36;5,4
 MacBook Air M5;funkčný (bežný + top);1175;8;4,1
 MacBook Air M5;⭐ top / záruka;1200;5;3,5
 MacBook Air M5;konfigurácia 16/512;1200;5;2,9
-MacBook Pro 13 M1;funkčný (bežný + top);550;15;10,2
+MacBook Pro 13 M1;funkčný (bežný + top);560;16;9,2
 MacBook Pro 13 M1;✅ bežný;520;11;12,0
+MacBook Pro 13 M1;⭐ top / záruka;590;5;2,1
 MacBook Pro 14 M4;funkčný (bežný + top);1300;5;4,2
 MacBook Pro M1 Pro/Max;funkčný (bežný + top);900;20;7,0
 MacBook Pro M1 Pro/Max;✅ bežný;900;13;5,4
@@ -132,11 +133,11 @@ Galaxy S24 Ultra;konfigurácia 256 GB;490;18;6,1
 Galaxy S24+;funkčný (bežný + top);390;11;3,8
 Galaxy S24+;✅ bežný;385;10;3,8
 Galaxy S24+;konfigurácia 512 GB;400;8;7,2
-Galaxy S25;funkčný (bežný + top);465;46;6,1
+Galaxy S25;funkčný (bežný + top);470;47;6,1
 Galaxy S25;🆕 nový;520;7;4,7
-Galaxy S25;✅ bežný;450;22;6,8
+Galaxy S25;✅ bežný;450;23;6,8
 Galaxy S25;⭐ top / záruka;470;24;5,2
-Galaxy S25;konfigurácia 256 GB;455;30;6,2
+Galaxy S25;konfigurácia 256 GB;460;31;6,2
 Galaxy S25;konfigurácia 128 GB;475;9;5,2
 Galaxy S25 FE;funkčný (bežný + top);395;16;6,7
 Galaxy S25 FE;⭐ top / záruka;420;11;6,7
@@ -167,8 +168,8 @@ Galaxy S26 Ultra;konfigurácia 1 TB;1100;7;13,4
 Galaxy Z Flip 5;funkčný (bežný + top);255;10;7,0
 Galaxy Z Flip 5;✅ bežný;250;9;6,8
 Galaxy Z Flip 5;konfigurácia 512 GB;270;6;14,2
-Galaxy Z Flip 6;funkčný (bežný + top);320;14;4,8
-Galaxy Z Flip 6;✅ bežný;300;7;11,1
+Galaxy Z Flip 6;funkčný (bežný + top);320;14;3,3
+Galaxy Z Flip 6;✅ bežný;300;7;15,8
 Galaxy Z Flip 6;⭐ top / záruka;330;7;3,2
 Galaxy Z Flip 6;konfigurácia 256 GB;310;10;8,2
 Galaxy Z Flip 7;funkčný (bežný + top);500;14;11,5
@@ -204,15 +205,15 @@ iPhone 12 Pro 256 GB;funkčný (bežný + top);195;6;3,6
 iPhone 12 Pro Max 128 GB;funkčný (bežný + top);225;8;8,8
 iPhone 12 Pro Max 128 GB;⭐ top / záruka;250;5;7,8
 iPhone 12 mini 128 GB;funkčný (bežný + top);165;6;7,0
-iPhone 13 128 GB;funkčný (bežný + top);220;63;4,3
-iPhone 13 128 GB;⭐ top / záruka;220;38;3,9
+iPhone 13 128 GB;funkčný (bežný + top);220;61;4,5
+iPhone 13 128 GB;⭐ top / záruka;220;36;4,5
 iPhone 13 128 GB;✅ bežný;200;25;4,6
 iPhone 13 128 GB;🔋 batéria pod 85 %;195;21;2,5
 iPhone 13 128 GB;🔧 poškodený;185;9;3,0
-iPhone 13 256 GB;funkčný (bežný + top);255;8;4,0
-iPhone 13 256 GB;⭐ top / záruka;265;6;4,8
-iPhone 13 Pro 128 GB;funkčný (bežný + top);280;43;4,8
-iPhone 13 Pro 128 GB;⭐ top / záruka;290;29;4,5
+iPhone 13 256 GB;funkčný (bežný + top);250;9;3,8
+iPhone 13 256 GB;⭐ top / záruka;250;7;4,1
+iPhone 13 Pro 128 GB;funkčný (bežný + top);280;44;4,6
+iPhone 13 Pro 128 GB;⭐ top / záruka;285;30;4,2
 iPhone 13 Pro 128 GB;✅ bežný;275;14;5,3
 iPhone 13 Pro 128 GB;🔧 poškodený;260;9;3,3
 iPhone 13 Pro 128 GB;🔋 batéria pod 85 %;250;9;5,2
@@ -228,8 +229,8 @@ iPhone 13 mini 128 GB;⭐ top / záruka;235;29;4,7
 iPhone 13 mini 128 GB;✅ bežný;205;10;5,1
 iPhone 13 mini 128 GB;🔋 batéria pod 85 %;200;6;7,9
 iPhone 13 mini 256 GB;funkčný (bežný + top);200;5;4,3
-iPhone 14 128 GB;funkčný (bežný + top);270;48;2,9
-iPhone 14 128 GB;⭐ top / záruka;270;27;2,3
+iPhone 14 128 GB;funkčný (bežný + top);270;49;2,8
+iPhone 14 128 GB;⭐ top / záruka;270;28;2,3
 iPhone 14 128 GB;✅ bežný;270;21;3,8
 iPhone 14 128 GB;🔋 batéria pod 85 %;235;24;3,8
 iPhone 14 128 GB;🔧 poškodený;255;8;5,1
@@ -282,9 +283,9 @@ iPhone 16 Plus 128 GB;⭐ top / záruka;555;6;5,2
 iPhone 16 Pro 128 GB;funkčný (bežný + top);600;62;4,8
 iPhone 16 Pro 128 GB;⭐ top / záruka;600;45;5,1
 iPhone 16 Pro 128 GB;✅ bežný;570;17;3,7
-iPhone 16 Pro 256 GB;funkčný (bežný + top);650;61;4,9
+iPhone 16 Pro 256 GB;funkčný (bežný + top);650;60;5,1
 iPhone 16 Pro 256 GB;✅ bežný;650;24;5,4
-iPhone 16 Pro 256 GB;⭐ top / záruka;650;37;4,5
+iPhone 16 Pro 256 GB;⭐ top / záruka;650;36;4,8
 iPhone 16 Pro 512 GB;funkčný (bežný + top);740;5;4,7
 iPhone 16 Pro Max 256 GB;funkčný (bežný + top);695;70;4,9
 iPhone 16 Pro Max 256 GB;✅ bežný;670;19;6,3
@@ -294,9 +295,9 @@ iPhone 16 Pro Max 512 GB;✅ bežný;795;6;7,2
 iPhone 16 Pro Max 512 GB;⭐ top / záruka;700;7;7,5
 iPhone 16e 128 GB;funkčný (bežný + top);395;6;2,6
 iPhone 16e 128 GB;🆕 nový;450;6;5,3
-iPhone 17 256 GB;funkčný (bežný + top);710;45;3,2
+iPhone 17 256 GB;funkčný (bežný + top);715;46;3,2
 iPhone 17 256 GB;🆕 nový;800;11;3,8
-iPhone 17 256 GB;⭐ top / záruka;720;29;3,1
+iPhone 17 256 GB;⭐ top / záruka;720;30;2,7
 iPhone 17 256 GB;✅ bežný;705;16;3,8
 iPhone 17 Pro 256 GB;funkčný (bežný + top);900;87;3,8
 iPhone 17 Pro 256 GB;✅ bežný;890;19;4,2
@@ -318,10 +319,10 @@ iPhone 18 Pro 256 GB;🆕 nový;1250;53;5,1
 iPhone 18 Pro 256 GB;⭐ top / záruka;1240;22;4,7
 iPhone 18 Pro 512 GB;funkčný (bežný + top);1400;6;7,6
 iPhone 18 Pro 512 GB;🆕 nový;1450;11;7,1
-iPhone 18 Pro Max 256 GB;funkčný (bežný + top);1370;24;4,3
+iPhone 18 Pro Max 256 GB;funkčný (bežný + top);1370;25;4,3
 iPhone 18 Pro Max 256 GB;✅ bežný;1350;11;4,1
 iPhone 18 Pro Max 256 GB;🆕 nový;1380;24;4,4
-iPhone 18 Pro Max 256 GB;⭐ top / záruka;1370;13;4,3
+iPhone 18 Pro Max 256 GB;⭐ top / záruka;1380;14;4,4
 iPhone 18 Pro Max 512 GB;funkčný (bežný + top);1600;5;5,8
 iPhone 18 Pro Max 512 GB;🆕 nový;1640;11;4,7
 iPhone Air 256 GB;funkčný (bežný + top);630;59;6,9
