@@ -800,9 +800,7 @@ def build_report(send):
     except Exception as e:
         print(f"[!] heureka prehľad: {e}", file=sys.stderr)
 
-    fl = flip_summary()
-    if fl:
-        lines += ["", fl]
+    # 12/2026: „Moje flipy“ sa už neposiela – evidencia flipov je na stránke Flip ceny (záložka Flipy)
 
     by_cat = {}
     for m, s in st.items():
