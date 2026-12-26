@@ -27,9 +27,9 @@ Galaxy S26;512 GB;590;655;20;33;2,2;9
 PS5 Slim Digital;;610;700;40;16;3,3;100
 iPhone 14 Pro Max;1 TB;500;585;44;14;1,9;14
 iPhone 14 Pro Max;256 GB;310;425;85;7;3,2;202
-iPhone 17 Pro Max;512 GB;1000;1200;116;5;5,2;47
 iPhone 14;256 GB;250;300;29;19;1,4;32
 MacBook Air M4;16/256;800;900;36;15;5,4;37
+iPhone 17 Pro Max;512 GB;1000;1200;116;5;5,2;47
 iPhone 13 Pro;;220;280;43;12;1,0;34
 MacBook Neo;8/256;550;640;45;11;7,0;9
 iPhone 13 Pro;256 GB;250;320;48;10;2,0;133
@@ -68,7 +68,7 @@ Garmin Fenix 8;;500;560;21;9;4,0;76
 iPhone 13 Pro Max;512 GB;300;350;26;7;0,7;15
 iPhone 13 mini;256 GB;200;250;32;6;3,9;41
 iPhone 14 Pro;;340;390;23;8;4,9;27
-iPhone 15 Pro Max;256 GB;520;600;37;5;2,7;427
+iPhone 15 Pro Max;256 GB;520;600;37;5;2,7;428
 iPhone 16 Pro;1 TB;780;870;29;6;4,6;17
 iPhone 14 Pro;128 GB;330;380;23;7;3,1;319
 iPhone 16 Pro;256 GB;620;690;23;7;4,0;313
@@ -87,7 +87,7 @@ Apple Watch Series 9;;130;170;26;5;5,5;64
 MacBook Air M1;8/256;370;450;48;3;5,6;39
 Galaxy Z Flip 7 FE;128 GB;300;325;3;38;1,2;8
 iPhone 17 Pro;256 GB;850;930;14;9;3,3;436
-Dell Latitude;;170;220;35;4;2,9;121
+Dell Latitude;;170;220;35;3;2,9;122
 iPhone 14 Plus;;250;280;10;11;2,1;9
 Galaxy S23;256 GB;200;240;22;5;7,7;48
 iPhone 13 Pro Max;128 GB;290;330;17;6;3,3;98
@@ -160,7 +160,7 @@ Galaxy Z Fold 6;256 GB;500;570;31;0;5,5;8
 Galaxy S25;512 GB;450;500;14;0;7,2;9
 Notebook RTX 3060;;370;650;234;0;5,2;15
 Notebook RTX 4070;;1300;1500;95;0;5,5;11
-ThinkPad X/L/E;;170;210;25;0;8,9;47
+ThinkPad X/L/E;;170;210;25;0;8,9;49
 ThinkPad X1;;200;220;6;0;7,5;17
 Apple Watch Ultra 2;;330;350;-4;2;4,1;186
 Galaxy S24;128 GB;280;300;-1;12;6,8;29
