@@ -1,18 +1,18 @@
 ﻿Kategória;Model;Medián ceny €;Variant (najčastejší);Aktívnych inzerátov;Nových za 30 dní;Nových za 7 dní;Zmizlo za 7 dní;Zmizlo za 30 dní;Medián dní do predaja;% zmizne do 3 dní;% zlacnených
-Apple Watch;Apple Watch Ultra 2;360;;36;173;30;3;20;4,9;3;8
-Apple Watch;Apple Watch SE;110;;36;147;36;5;27;4,2;8;7
-Apple Watch;Apple Watch Ultra 3;500;;21;89;17;7;12;1,9;7;13
+Apple Watch;Apple Watch SE;110;;37;147;35;5;27;4,2;8;7
+Apple Watch;Apple Watch Ultra 2;360;;36;173;29;3;20;4,9;3;8
+Apple Watch;Apple Watch Ultra 3;500;;21;89;17;6;12;1,9;7;13
 Apple Watch;Apple Watch Series 10;230;;20;94;16;1;11;3,3;6;17
 Apple Watch;Apple Watch Series 8;130;;18;66;14;1;9;5,7;3;11
 Apple Watch;Apple Watch Ultra;255;;16;130;9;2;8;3,4;2;12
 Apple Watch;Apple Watch Series 12;380;;16;66;17;5;28;3,4;16;18
-Apple Watch;Apple Watch Series 11;300;;15;79;13;2;18;3,4;12;9
+Apple Watch;Apple Watch Series 11;300;;15;79;11;2;18;3,4;12;9
 Apple Watch;Apple Watch Series 9;170;;12;66;10;0;6;5,5;5;14
 Apple Watch;Apple Watch Ultra 4;675;;9;65;10;4;13;4,5;7;29
 Firemné notebooky;Dell Latitude;230;;76;138;24;8;10;3,0;3;9
-Firemné notebooky;HP EliteBook;190;;74;88;35;2;5;1,9;4;2
+Firemné notebooky;HP EliteBook;190;;74;88;33;2;5;1,9;4;2
 Firemné notebooky;ThinkPad T;250;;44;151;19;7;6;5,8;1;3
-Firemné notebooky;ThinkPad X/L/E;240;;26;59;11;5;3;8,8;0;5
+Firemné notebooky;ThinkPad X/L/E;240;;24;59;11;5;3;8,8;0;5
 Firemné notebooky;ThinkPad X1;220;;8;19;2;2;2;8,3;0;16
 Firemné notebooky;ThinkPad P;470;;6;19;4;0;0;;0;11
 Garmin;Garmin Fenix 8;580;;26;80;19;7;32;4,0;7;28
@@ -30,24 +30,24 @@ Garmin;Garmin Fenix 7;250;;3;6;2;0;0;;0;17
 Garmin;Garmin Fenix 9 Pro;1100;;2;14;2;0;2;4,2;0;21
 Garmin;Garmin Forerunner 955;235;;1;6;0;0;3;3,2;17;33
 Garmin;Garmin Fenix 9;345;;1;3;1;0;1;6,4;0;0
-Herné notebooky;Notebook RTX 5060;1275;;18;20;9;2;5;2,3;21;20
-Herné notebooky;Notebook RTX 3070;750;;14;16;5;4;6;4,1;7;12
+Herné notebooky;Notebook RTX 5060;1275;;19;21;10;2;5;2,3;21;19
+Herné notebooky;Notebook RTX 3070;750;;15;17;6;4;6;4,1;6;12
 Herné notebooky;Notebook RTX 3060;700;;13;17;6;2;2;5,2;0;12
-Herné notebooky;Notebook RTX 4070;1500;;11;14;7;2;2;5,7;0;14
+Herné notebooky;Notebook RTX 4070;1500;;11;14;5;2;2;5,7;0;14
 Herné notebooky;Notebook RTX 5070;1800;;9;12;4;3;2;2,7;9;8
-Herné notebooky;Notebook RTX 3050;500;;7;22;7;9;10;3,3;20;32
-Herné notebooky;Notebook RTX 4060;850;;7;13;6;5;5;4,4;18;8
-Herné notebooky;Notebook RTX 5050;875;;7;13;4;1;1;3,7;0;23
-Herné notebooky;Notebook RTX 4050;700;;6;18;8;6;9;2,7;29;28
+Herné notebooky;Notebook RTX 3050;500;;8;23;7;9;10;3,3;20;30
+Herné notebooky;Notebook RTX 4060;850;;7;14;7;5;5;4,4;17;7
+Herné notebooky;Notebook RTX 4050;700;;6;19;9;7;10;2,7;29;26
+Herné notebooky;Notebook RTX 5050;875;;6;13;4;2;2;3,9;0;23
 Herné notebooky;Notebook RTX 3080;900;;6;2;1;0;0;;0;50
 Herné notebooky;Notebook RTX 5080;3500;;4;5;2;1;1;4,1;0;40
 Herné notebooky;Notebook RTX 4080;1625;;2;4;0;0;0;;0;25
 Herné notebooky;Notebook RTX 5090;3890;;1;1;0;0;0;;0;0
 Herné notebooky;Notebook RTX 4090;2900;;1;0;0;0;0;;;
-Konzoly;PS5 Slim s mechanikou;700;;71;473;87;54;226;4,4;14;26
-Konzoly;PS5 s mechanikou;650;;66;452;83;65;232;3,9;17;18
-Konzoly;PS5 Pro;1175;;23;163;31;18;63;4,4;10;32
-Konzoly;PS5 Slim Digital;700;;13;89;23;10;42;3,1;19;22
+Konzoly;PS5 Slim s mechanikou;700;;72;474;82;55;224;4,5;14;27
+Konzoly;PS5 s mechanikou;650;;66;452;82;65;232;3,9;17;18
+Konzoly;PS5 Pro;1175;;23;163;29;18;63;4,4;10;32
+Konzoly;PS5 Slim Digital;700;;13;89;22;9;42;3,1;19;22
 Konzoly;Xbox Series X;700;;7;28;9;5;21;3,2;21;14
 Konzoly;PS5 Digital;625;;6;32;5;0;17;4,9;13;16
 Mac;Mac mini M4;650;16/256;10;14;2;2;7;9,3;0;21
@@ -58,18 +58,18 @@ Mac;Mac mini M1;445;8/512;6;7;1;2;5;7,4;0;29
 Mac;Mac mini M4 Pro;1375;24/512;2;3;1;2;2;7,5;33;33
 Mac;Mac mini M2 Pro;670;16/512;2;0;0;0;0;;;
 Mac;iMac 24 M4;1200;16/256;1;4;0;0;3;10,5;25;50
-MacBook;MacBook Air M1;485;8/256;31;74;8;7;41;6,7;4;19
+MacBook;MacBook Air M1;490;8/256;31;75;9;8;42;6,6;4;19
 MacBook;MacBook Air M2;700;8/256;26;54;4;8;25;5,2;8;19
 MacBook;MacBook Air M4;900;16/256;18;56;15;8;36;5,9;11;20
 MacBook;MacBook Air M5;1150;16/512;18;29;7;2;10;4,0;15;24
 MacBook;MacBook Air M3;840;8/512;17;34;4;7;13;5,9;3;15
-MacBook;MacBook Pro 13 M1;515;8/256;16;37;10;5;18;8,9;9;35
+MacBook;MacBook Pro 13 M1;515;8/256;15;37;10;6;19;8,8;9;35
 MacBook;MacBook Pro M1 Pro/Max;800;16/512;11;27;5;6;20;6,4;8;22
 MacBook;MacBook Pro M5 Pro/Max;2250;24/1TB;8;12;2;0;4;5,1;17;33
 MacBook;MacBook Pro 14 M5;1550;16/512;5;14;2;2;5;7,2;0;7
 MacBook;MacBook Pro 13 M2;695;8/256;5;11;2;0;4;7,4;0;27
 MacBook;MacBook Neo;640;8/256;4;17;2;2;5;9,9;0;53
-MacBook;MacBook Pro M3 Pro/Max;1260;18/512;4;10;0;2;2;9,9;0;30
+MacBook;MacBook Pro M3 Pro/Max;1260;18/512;4;11;0;2;2;9,9;0;27
 MacBook;MacBook Pro 14 M3;1000;8/512;4;4;1;1;1;9,1;0;25
 MacBook;MacBook Pro M2 Pro/Max;1050;16/512;3;15;3;3;8;9,7;8;40
 MacBook;MacBook Pro M4 Pro/Max;2110;SSD 512;3;6;2;1;3;4,8;0;17
@@ -77,57 +77,57 @@ MacBook;MacBook Pro 14 M4;1400;16/512;2;7;0;0;5;4,8;14;43
 MacBook;MacBook Pro M2–M4 Pro/Max;1450;18/1TB;1;1;0;0;0;;0;0
 Ostatné;iPad Air (M);550;;1;1;1;0;0;;0;100
 Ostatné;iPad Pro (M);595;;0;1;0;0;1;5,1;0;0
-Samsung;Galaxy S26 Ultra;950;512 GB;57;270;36;25;88;5,0;8;24
-Samsung;Galaxy S26;620;256 GB;48;152;41;22;75;4,9;17;20
+Samsung;Galaxy S26 Ultra;950;512 GB;56;271;36;26;89;5,0;8;24
+Samsung;Galaxy S26;620;256 GB;50;154;43;21;75;4,9;16;21
 Samsung;Galaxy S24;330;256 GB;44;93;21;9;43;5,2;12;19
 Samsung;Galaxy S24 Ultra;590;512 GB;41;85;13;4;30;6,0;6;14
 Samsung;Galaxy S25;500;256 GB;40;127;19;12;43;5,7;5;30
-Samsung;Galaxy S25 Ultra;655;256 GB;37;154;19;15;57;5,3;7;16
-Samsung;Galaxy S23 Ultra;390;256 GB;34;68;10;5;31;4,6;16;21
+Samsung;Galaxy S25 Ultra;655;256 GB;36;154;19;16;58;5,6;7;16
+Samsung;Galaxy S23 Ultra;390;256 GB;35;69;11;5;31;4,6;16;20
 Samsung;Galaxy Z Fold 7;810;512 GB;26;52;0;1;9;7,5;2;29
 Samsung;Galaxy Z Flip 6;350;256 GB;24;40;5;5;10;5,3;5;20
-Samsung;Galaxy Z Flip 7;560;512 GB;20;28;4;5;10;6,8;0;14
+Samsung;Galaxy Z Flip 7;560;512 GB;21;29;5;5;10;6,8;0;14
 Samsung;Galaxy S23;250;256 GB;18;68;6;14;42;7,4;6;28
-Samsung;Galaxy Z Fold 8;1200;256 GB;17;36;2;2;13;5,8;6;22
+Samsung;Galaxy Z Fold 8;1200;256 GB;17;36;2;2;12;6,1;6;22
 Samsung;Galaxy Z Fold 5;450;512 GB;17;13;4;2;1;7,2;0;0
-Samsung;Galaxy Z Flip 5;285;512 GB;16;22;7;4;10;7,0;15;23
+Samsung;Galaxy Z Flip 5;285;512 GB;14;22;7;6;10;7,0;15;23
 Samsung;Galaxy S23+;315;256 GB;13;18;2;2;5;8,2;6;17
 Samsung;Galaxy S23 FE;250;128 GB;12;53;2;0;8;4,7;2;2
-Samsung;Galaxy S24+;400;512 GB;11;16;4;2;8;4,3;8;56
+Samsung;Galaxy S24+;310;256 GB;11;16;4;2;8;4,3;8;56
 Samsung;Galaxy S24 FE;280;128 GB;11;14;3;3;6;4,3;8;7
-Samsung;Galaxy S25 FE;435;128 GB;10;36;3;3;13;6,8;0;31
-Samsung;Galaxy Z Flip 8;710;256 GB;10;28;4;6;14;6,1;8;14
+Samsung;Galaxy S25 FE;435;128 GB;9;36;3;4;13;6,8;0;31
+Samsung;Galaxy Z Flip 8;710;256 GB;9;28;4;7;14;6,1;8;14
 Samsung;Galaxy Z Fold 6;550;256 GB;8;16;3;2;9;6,0;6;38
 Samsung;Galaxy Z Fold 8 Ultra;1280;256 GB;6;30;4;3;10;5,3;7;13
 Samsung;Galaxy S25+;560;512 GB;6;8;3;0;5;3,4;33;25
-Samsung;Galaxy S26 FE;570;128 GB;2;30;3;1;10;3,6;10;53
+Samsung;Galaxy S26 FE;570;128 GB;2;31;3;1;10;3,6;10;55
 Samsung;Galaxy Z Flip 7 FE;325;128 GB;1;8;0;0;3;1,2;38;25
-Samsung;Galaxy S26+;800;256 GB;1;3;1;0;1;2,7;50;0
-iPhone;iPhone 13;230;128 GB;109;790;146;31;129;3,1;7;14
-iPhone;iPhone 16 Pro;650;128 GB;105;795;137;33;149;3,6;8;17
-iPhone;iPhone 15 Pro;500;128 GB;103;819;131;37;142;2,8;7;15
-iPhone;iPhone 14 Pro;385;128 GB;83;583;139;28;109;3,0;9;10
-iPhone;iPhone 18 Pro;1280;256 GB;82;405;77;40;144;4,7;10;21
-iPhone;iPhone 15 Pro Max;585;256 GB;77;488;90;18;69;2,8;7;12
-iPhone;iPhone 14;270;128 GB;75;567;110;25;101;2,9;9;11
-iPhone;iPhone 15;380;128 GB;73;442;127;41;113;2,5;12;12
-iPhone;iPhone 16 Pro Max;720;256 GB;68;483;89;29;101;3,9;8;22
-iPhone;iPhone 17;770;256 GB;62;345;64;23;71;3,2;9;11
-iPhone;iPhone 16;520;128 GB;61;364;98;19;90;2,9;12;13
-iPhone;iPhone 17 Pro;930;256 GB;59;658;122;44;170;2,8;13;15
-iPhone;iPhone 17 Pro Max;1000;256 GB;57;377;79;31;97;3,0;10;18
-iPhone;iPhone 18 Pro Max;1420;256 GB;57;242;46;21;77;4,3;7;32
-iPhone;iPhone 14 Pro Max;425;256 GB;55;428;56;9;66;3,2;8;19
-iPhone;iPhone 13 Pro;300;128 GB;53;511;79;14;98;2,9;10;12
-iPhone;iPhone Air;695;256 GB;48;116;21;19;60;6,3;9;33
-iPhone;iPhone 13 mini;220;128 GB;44;303;56;9;65;3,9;10;12
-iPhone;iPhone 13 Pro Max;330;128 GB;34;238;55;15;38;3,2;7;12
-iPhone;iPhone 12 Pro;190;128 GB;30;237;64;4;20;3,6;3;5
-iPhone;iPhone 12;170;128 GB;22;172;53;4;23;6,9;3;1
-iPhone;iPhone 12 Pro Max;270;128 GB;16;137;36;2;13;7,8;2;2
-iPhone;iPhone 12 mini;170;128 GB;14;120;17;0;8;7,6;1;3
+Samsung;Galaxy S26+;800;256 GB;1;3;1;0;1;2,7;33;0
+iPhone;iPhone 13;230;128 GB;109;791;143;31;128;3,1;7;14
+iPhone;iPhone 16 Pro;650;128 GB;107;797;139;33;149;3,6;7;18
+iPhone;iPhone 15 Pro;500;128 GB;105;821;131;36;141;2,9;7;15
+iPhone;iPhone 14 Pro;385;128 GB;84;584;139;28;109;3,0;9;10
+iPhone;iPhone 18 Pro;1280;256 GB;82;405;77;39;144;4,7;10;21
+iPhone;iPhone 14;270;128 GB;77;571;113;26;102;2,8;9;11
+iPhone;iPhone 15;380;128 GB;76;445;127;40;112;2,6;12;12
+iPhone;iPhone 15 Pro Max;585;256 GB;73;488;89;21;72;2,7;7;12
+iPhone;iPhone 16 Pro Max;720;256 GB;68;483;86;29;100;3,9;8;22
+iPhone;iPhone 16;520;128 GB;63;366;98;18;90;2,9;12;14
+iPhone;iPhone 17;770;256 GB;63;345;65;24;72;3,2;9;11
+iPhone;iPhone 17 Pro;930;256 GB;58;657;122;45;171;2,7;13;15
+iPhone;iPhone 18 Pro Max;1420;256 GB;58;243;47;21;77;4,3;7;32
+iPhone;iPhone 14 Pro Max;425;256 GB;57;430;58;9;66;3,2;8;19
+iPhone;iPhone 17 Pro Max;1000;256 GB;57;377;77;31;97;3,0;10;18
+iPhone;iPhone 13 Pro;300;128 GB;53;510;79;14;98;2,9;10;12
+iPhone;iPhone Air;700;256 GB;48;116;20;19;60;6,3;9;33
+iPhone;iPhone 13 mini;220;128 GB;47;306;58;8;65;3,9;10;12
+iPhone;iPhone 13 Pro Max;330;128 GB;34;237;54;14;38;3,2;7;12
+iPhone;iPhone 12 Pro;190;128 GB;32;239;66;4;20;3,6;3;5
+iPhone;iPhone 12;170;128 GB;23;173;54;4;23;6,9;3;1
+iPhone;iPhone 12 Pro Max;270;128 GB;16;137;35;2;13;7,8;2;2
+iPhone;iPhone 12 mini;170;128 GB;16;122;19;0;8;7,6;1;3
 iPhone;iPhone 14 Plus;320;128 GB;11;75;12;3;21;2,1;16;13
-iPhone;iPhone 17e;530;256 GB;9;67;8;0;11;5,1;6;16
+iPhone;iPhone 17e;530;256 GB;9;68;9;0;11;5,1;6;16
 iPhone;iPhone 15 Plus;400;128 GB;9;66;10;2;8;3,2;5;20
-iPhone;iPhone 16 Plus;560;128 GB;7;57;8;0;17;3,4;15;7
-iPhone;iPhone 16e;400;128 GB;7;51;9;2;14;4,1;4;6
+iPhone;iPhone 16 Plus;560;128 GB;7;57;8;0;17;3,4;15;9
+iPhone;iPhone 16e;400;128 GB;7;51;9;2;13;5,0;4;6
