@@ -1,5 +1,5 @@
 ﻿Model;Variant;Lacné kusy od €;Medián €;Rozdiel €;% predaných do 3 dní;Medián dní;Inzerátov 30 dní
-PS5 Pro;;580;1140;479;10;4,4;163
+PS5 Pro;;580;1120;461;10;4,4;162
 Notebook RTX 5060;;950;1250;212;19;2,3;21
 Notebook RTX 4060;;600;840;180;15;4,4;14
 iPhone 15 Pro Max;;300;500;165;17;2,6;16
@@ -8,7 +8,7 @@ iPhone 17 Pro;;950;1285;245;10;1,7;54
 Xbox Series X;;550;700;100;21;1,9;28
 Galaxy Z Fold 8 Ultra;512 GB;1200;1450;148;12;4,9;8
 iPhone 18 Pro Max;;1270;1500;125;14;1,1;17
-PS5 s mechanikou;;500;650;104;17;3,8;453
+PS5 s mechanikou;;500;650;104;17;3,8;454
 MacBook Air M5;16/512;1000;1150;70;25;2,7;17
 iPhone 14 Pro Max;512 GB;430;600;127;14;0,9;23
 PS5 Digital;;500;670;124;13;4,6;32
@@ -17,9 +17,9 @@ MacBook Pro 13 M1;16/512;550;640;45;29;11,7;8
 iPhone 15 Pro Max;1 TB;500;600;58;21;1,0;15
 Galaxy S23 Ultra;256 GB;260;355;70;18;3,7;20
 Galaxy S26;512 GB;590;675;39;29;3,8;10
-iPhone 15;;290;370;54;19;1,7;39
+iPhone 15;;300;375;49;20;1,7;38
 iPhone 16;256 GB;500;600;57;17;1,3;47
-PS5 Slim s mechanikou;;630;750;67;14;4,2;475
+PS5 Slim s mechanikou;;630;750;67;14;4,2;474
 Notebook RTX 4050;;600;675;28;31;2,7;20
 MacBook Air M2;8/256;520;630;65;12;2,8;18
 iPhone 15 Pro;;420;500;45;17;1,4;37
@@ -32,7 +32,7 @@ iPhone 15;256 GB;350;420;41;17;1,3;58
 PS5 Slim Digital;;620;700;31;22;3,0;89
 iPhone 14 Pro Max;256 GB;300;425;95;7;2,5;194
 iPhone 16 Pro;1 TB;780;925;80;8;1,3;16
-iPhone 14;256 GB;250;300;29;22;1,3;30
+iPhone 14;256 GB;250;300;29;22;1,3;31
 Galaxy S23 Ultra;512 GB;350;425;45;14;4,9;41
 iPhone 16;;450;530;43;14;2,4;31
 MacBook Air M4;16/256;800;900;36;15;4,7;40
@@ -57,7 +57,7 @@ iPhone 13 mini;128 GB;180;220;25;12;1,8;238
 Galaxy S23+;256 GB;250;310;37;8;5,2;14
 Galaxy S26 Ultra;256 GB;790;880;29;9;4,3;115
 iPhone 17 Pro;256 GB;850;940;23;11;2,3;449
-iPhone 14 Pro;256 GB;350;400;22;12;2,0;180
+iPhone 14 Pro;256 GB;350;400;22;12;2,0;181
 iPhone 14 Pro Max;128 GB;350;410;31;8;2,5;171
 Garmin Fenix 8;;500;570;29;8;4,0;81
 Galaxy S24;128 GB;280;320;18;12;4,3;27
@@ -102,7 +102,7 @@ iPhone 17e;256 GB;500;565;28;3;4,5;66
 Apple Watch Series 10;;200;230;15;6;2,6;91
 Galaxy Z Fold 8;256 GB;1100;1200;16;6;5,3;20
 iPhone 12 Pro Max;128 GB;200;270;50;2;0,3;61
-HP EliteBook;;165;200;22;4;2,6;94
+HP EliteBook;;165;200;22;4;2,6;95
 Galaxy S23 FE;128 GB;210;250;24;3;5,1;31
 Galaxy Z Flip 6;256 GB;300;345;21;4;9,2;28
 Apple Watch Series 12;;350;380;4;17;2,5;64
@@ -117,10 +117,10 @@ iPhone 18 Pro;1 TB;1710;1850;12;4;8,1;27
 iPhone 15 Pro Max;512 GB;560;620;17;3;0,6;41
 iPhone 15 Plus;128 GB;370;420;20;2;2,8;53
 Galaxy S24 Ultra;256 GB;470;510;4;8;5,1;27
-iPhone 14;;230;260;12;2;3,2;45
+iPhone 14;;230;260;12;2;3,2;47
 Apple Watch Ultra;;220;255;17;2;3,4;127
 iPhone 15 Pro;512 GB;550;600;7;4;3,4;58
-iPhone 12 mini;128 GB;140;170;18;1;7,3;86
+iPhone 12 mini;128 GB;140;170;17;1;7,3;87
 iPhone 12 Pro;;175;190;2;11;0,2;9
 Apple Watch Ultra 2;;330;360;4;3;3,7;171
 iPhone 13 Pro Max;;250;300;29;0;8,2;15
@@ -167,8 +167,8 @@ Apple Watch Ultra 3;;470;500;-4;7;1,8;94
 iPhone 18 Pro;512 GB;1400;1500;-6;5;7,4;101
 Galaxy S25 Ultra;256 GB;610;650;-5;6;4,9;74
 iPhone Air;;750;800;-6;14;3,9;8
-iPhone 18 Pro Max;256 GB;1300;1385;-12;7;4,3;165
 Galaxy S25;128 GB;450;475;-8;11;2,3;12
+iPhone 18 Pro Max;256 GB;1300;1380;-14;7;4,3;166
 Galaxy Z Fold 7;256 GB;770;800;-26;4;9,5;23
 Galaxy S25 Ultra;1 TB;750;750;-52;4;5,8;26
 Galaxy S26;256 GB;590;620;-13;16;4,2;139
