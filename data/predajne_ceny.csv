@@ -1,7 +1,7 @@
 ﻿Model;Stav;Predajná cena €;Predaných kusov (45 dní);Medián dní do predaja
-Apple Watch SE;funkčný (bežný + top);140;28;4,5
+Apple Watch SE;funkčný (bežný + top);140;29;4,4
 Apple Watch SE;✅ bežný;140;8;6,0
-Apple Watch SE;⭐ top / záruka;140;20;3,8
+Apple Watch SE;⭐ top / záruka;140;21;3,4
 Apple Watch Series 10;funkčný (bežný + top);200;15;3,0
 Apple Watch Series 10;✅ bežný;220;5;8,9
 Apple Watch Series 10;⭐ top / záruka;195;10;3,0
@@ -188,20 +188,20 @@ Galaxy S26;konfigurácia 512 GB;610;8;5,2
 Galaxy S26;konfigurácia 256 GB;620;44;3,9
 Galaxy S26;konfigurácia 128 GB;460;5;
 Galaxy S26 FE;🆕 nový;430;6;3,6
-Galaxy S26 Ultra;funkčný (bežný + top);900;77;5,0
+Galaxy S26 Ultra;funkčný (bežný + top);900;78;5,0
 Galaxy S26 Ultra;⭐ top / záruka;900;56;4,5
 Galaxy S26 Ultra;🆕 nový;950;34;6,3
-Galaxy S26 Ultra;✅ bežný;900;21;13,5
+Galaxy S26 Ultra;✅ bežný;900;22;13,5
 Galaxy S26 Ultra;konfigurácia 512 GB;900;33;5,0
-Galaxy S26 Ultra;konfigurácia 256 GB;870;29;4,6
+Galaxy S26 Ultra;konfigurácia 256 GB;875;30;4,6
 Galaxy S26 Ultra;konfigurácia 1 TB;1100;10;11,3
 Galaxy Z Flip 5;funkčný (bežný + top);250;15;6,8
 Galaxy Z Flip 5;✅ bežný;250;12;4,8
 Galaxy Z Flip 5;konfigurácia 512 GB;265;8;11,3
-Galaxy Z Flip 6;funkčný (bežný + top);320;20;3,6
-Galaxy Z Flip 6;✅ bežný;300;9;15,8
+Galaxy Z Flip 6;funkčný (bežný + top);320;21;3,6
+Galaxy Z Flip 6;✅ bežný;300;10;15,8
 Galaxy Z Flip 6;⭐ top / záruka;320;11;3,3
-Galaxy Z Flip 6;konfigurácia 256 GB;310;14;8,6
+Galaxy Z Flip 6;konfigurácia 256 GB;300;15;8,6
 Galaxy Z Flip 7;funkčný (bežný + top);490;20;6,8
 Galaxy Z Flip 7;✅ bežný;500;10;15,1
 Galaxy Z Flip 7;⭐ top / záruka;460;10;4,3
@@ -217,10 +217,10 @@ Galaxy Z Fold 6;funkčný (bežný + top);550;13;6,0
 Galaxy Z Fold 6;✅ bežný;590;8;6,7
 Galaxy Z Fold 6;⭐ top / záruka;550;5;6,0
 Galaxy Z Fold 6;konfigurácia 512 GB;650;5;10,6
-Galaxy Z Fold 7;funkčný (bežný + top);860;16;7,5
-Galaxy Z Fold 7;✅ bežný;925;10;7,5
+Galaxy Z Fold 7;funkčný (bežný + top);870;15;7,5
+Galaxy Z Fold 7;✅ bežný;950;9;7,5
 Galaxy Z Fold 7;⭐ top / záruka;800;6;4,7
-Galaxy Z Fold 7;konfigurácia 512 GB;900;9;4,7
+Galaxy Z Fold 7;konfigurácia 512 GB;925;8;4,7
 Galaxy Z Fold 8;funkčný (bežný + top);1250;18;5,7
 Galaxy Z Fold 8;✅ bežný;1270;12;5,5
 Galaxy Z Fold 8;⭐ top / záruka;1200;6;5,8
@@ -240,8 +240,8 @@ iPhone 12 Pro 256 GB;funkčný (bežný + top);195;6;3,6
 iPhone 12 Pro Max 128 GB;funkčný (bežný + top);210;10;7,3
 iPhone 12 Pro Max 128 GB;⭐ top / záruka;230;7;6,9
 iPhone 12 mini 128 GB;funkčný (bežný + top);165;6;7,0
-iPhone 13 128 GB;funkčný (bežný + top);220;83;3,6
-iPhone 13 128 GB;⭐ top / záruka;220;52;3,1
+iPhone 13 128 GB;funkčný (bežný + top);220;85;3,5
+iPhone 13 128 GB;⭐ top / záruka;220;54;2,9
 iPhone 13 128 GB;✅ bežný;200;31;4,1
 iPhone 13 128 GB;🔋 batéria pod 85 %;200;29;2,0
 iPhone 13 128 GB;🔧 poškodený;200;13;2,9
@@ -267,8 +267,8 @@ iPhone 13 mini 128 GB;⭐ top / záruka;230;35;2,2
 iPhone 13 mini 128 GB;✅ bežný;200;13;4,5
 iPhone 13 mini 128 GB;🔋 batéria pod 85 %;200;8;4,5
 iPhone 13 mini 256 GB;funkčný (bežný + top);200;5;4,3
-iPhone 14 128 GB;funkčný (bežný + top);270;64;2,3
-iPhone 14 128 GB;⭐ top / záruka;270;37;2,2
+iPhone 14 128 GB;funkčný (bežný + top);270;65;2,3
+iPhone 14 128 GB;⭐ top / záruka;270;38;2,2
 iPhone 14 128 GB;✅ bežný;260;27;2,9
 iPhone 14 128 GB;🔧 poškodený;255;8;5,1
 iPhone 14 128 GB;🔋 batéria pod 85 %;235;28;2,1
@@ -294,8 +294,8 @@ iPhone 14 Pro Max 256 GB;funkčný (bežný + top);390;27;2,6
 iPhone 14 Pro Max 256 GB;⭐ top / záruka;420;14;2,2
 iPhone 14 Pro Max 256 GB;✅ bežný;310;13;2,8
 iPhone 14 Pro Max 256 GB;🔋 batéria pod 85 %;400;5;5,3
-iPhone 15 128 GB;funkčný (bežný + top);350;72;2,9
-iPhone 15 128 GB;✅ bežný;330;28;2,9
+iPhone 15 128 GB;funkčný (bežný + top);350;73;2,9
+iPhone 15 128 GB;✅ bežný;330;29;2,9
 iPhone 15 128 GB;⭐ top / záruka;355;44;2,9
 iPhone 15 128 GB;🔋 batéria pod 85 %;350;19;1,2
 iPhone 15 256 GB;funkčný (bežný + top);400;14;1,5
@@ -343,9 +343,9 @@ iPhone 16 Pro Max 512 GB;⭐ top / záruka;700;15;2,2
 iPhone 16e 128 GB;funkčný (bežný + top);400;9;2,2
 iPhone 16e 128 GB;⭐ top / záruka;400;6;2,4
 iPhone 16e 128 GB;🆕 nový;450;6;5,3
-iPhone 17 256 GB;funkčný (bežný + top);700;64;3,1
+iPhone 17 256 GB;funkčný (bežný + top);700;65;3,1
 iPhone 17 256 GB;🆕 nový;800;14;3,0
-iPhone 17 256 GB;⭐ top / záruka;700;47;2,9
+iPhone 17 256 GB;⭐ top / záruka;705;48;2,6
 iPhone 17 256 GB;✅ bežný;700;17;3,6
 iPhone 17 256 GB;🔧 poškodený;750;5;1,3
 iPhone 17 Pro 256 GB;funkčný (bežný + top);900;122;3,0
@@ -368,7 +368,7 @@ iPhone 18 Pro 256 GB;✅ bežný;1200;20;3,5
 iPhone 18 Pro 256 GB;🆕 nový;1240;71;4,2
 iPhone 18 Pro 256 GB;⭐ top / záruka;1240;42;3,6
 iPhone 18 Pro 512 GB;funkčný (bežný + top);1375;8;4,3
-iPhone 18 Pro 512 GB;🆕 nový;1470;16;7,2
+iPhone 18 Pro 512 GB;🆕 nový;1480;17;7,1
 iPhone 18 Pro Max 256 GB;funkčný (bežný + top);1350;32;3,9
 iPhone 18 Pro Max 256 GB;✅ bežný;1350;13;3,3
 iPhone 18 Pro Max 256 GB;🆕 nový;1380;32;4,5
@@ -376,8 +376,8 @@ iPhone 18 Pro Max 256 GB;⭐ top / záruka;1350;19;4,3
 iPhone 18 Pro Max 512 GB;funkčný (bežný + top);1600;7;4,7
 iPhone 18 Pro Max 512 GB;✅ bežný;1650;5;4,7
 iPhone 18 Pro Max 512 GB;🆕 nový;1615;14;3,8
-iPhone Air 256 GB;funkčný (bežný + top);630;73;5,9
-iPhone Air 256 GB;⭐ top / záruka;630;49;5,2
+iPhone Air 256 GB;funkčný (bežný + top);630;74;5,8
+iPhone Air 256 GB;⭐ top / záruka;625;50;4,8
 iPhone Air 256 GB;✅ bežný;640;24;9,3
 iPhone Air 256 GB;🆕 nový;690;6;5,3
 iPhone Air 512 GB;funkčný (bežný + top);700;5;10,0
